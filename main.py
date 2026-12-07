@@ -68,7 +68,7 @@ with st.sidebar:
     st.page_link("pages/2_GitHub_Showcase.py",label="⌘ GitHub Showcase")
     st.markdown("---")
     st.markdown(f'<a href="{GITHUB}" target="_blank">GitHub ↗</a><br><a href="{LINKEDIN}" target="_blank">LinkedIn ↗</a><br><a href="{EMAIL}">Email ↗</a>',unsafe_allow_html=True)
-st.markdown('<meta name="description" content="Muhammad Rafique — A-Level student exploring Artificial Intelligence, Data Science and software engineering. Explore projects, skills and experience."><meta name="theme-color" content="#080b18">', unsafe_allow_html=True)
+st.markdown('<meta name="description" content="Muhammad Rafique — A-Level student exploring Artificial Intelligence, Data Science and software engineering. Explore projects, skills and experience."><meta name="theme-color" content="#0b1110">', unsafe_allow_html=True)
 
 def heading(number, title, description):
     st.markdown(f'<div class="section"><div class="section-kicker">{number}</div><div class="section-title">{title}</div><div class="section-desc">{description}</div></div>', unsafe_allow_html=True)
