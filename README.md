@@ -34,12 +34,13 @@ streamlit run main.py
 \`\`\`
 
 ## Design system
-- Midnight navy foundation
-- Electric indigo and violet gradients
-- Ice-blue highlights with soft pink accents
+- Deep graphite and forest-green foundation
+- Emerald and mint highlights with warm champagne accents
+- Editorial typography, persistent sidebar navigation and responsive layouts
 - Responsive layout and reduced-motion support
 - Animated hero treatment, project filtering, skill indicators and high-level architecture diagrams
-- Custom SVG hero artwork in the assets folder
+- Custom SVG hero artwork featuring a developer working at a laptop
+- A-Level subjects: Mathematics, Physics and Computer Science
 
 ## Built with
 - Python
