@@ -23,7 +23,7 @@ with st.sidebar:
     st.markdown('<div style="font:800 21px Manrope;color:#f3f6ef">MR<span style="color:#b6e36a">.</span></div><div style="font-size:9px;letter-spacing:.2em;color:#c5d5ce;margin:2px 0 18px">PORTFOLIO / NAVIGATION</div>', unsafe_allow_html=True)
     st.page_link(ROOT / "main.py", label="⌂ Portfolio Home")
     st.page_link(ROOT / "pages" / "1_Project_Lab.py", label="✦ Project Lab")
-    st.page_link(Path(__file__).resolve(), label="⌘ GitHub Showcase")
+    st.markdown("**⌘ GitHub Showcase**")
     st.markdown("---")
     st.markdown('<a href="https://github.com/MuhammadRafiq215" target="_blank">GitHub ↗</a><br><a href="https://www.linkedin.com/in/muhammad-rafique-ai" target="_blank">LinkedIn ↗</a>', unsafe_allow_html=True)
 
