@@ -6,7 +6,7 @@ The portfolio highlights selected projects, technical skills, education, interns
 
 ## Live portfolio
 
-- **Portfolio:** https://muhammadrafique.pythonanywhere.com/
+- **Portfolio:** https://muhammad-rafique-portfolio.streamlit.app/
 - **GitHub:** https://github.com/MuhammadRafiq215
 - **LinkedIn:** https://www.linkedin.com/in/muhammad-rafique-ai
 - **EduBridge AI:** https://educationbridge-ai.streamlit.app/
@@ -14,8 +14,8 @@ The portfolio highlights selected projects, technical skills, education, interns
 ## Featured work
 
 - **EduBridge AI** — AI-powered education platform.
-- **Thor-Dataflow** — data workflow and analytics project.
-- **Student Management System** — Python, Flask and SQLAlchemy.
+- **Thor-Dataflow:** https://muhammadrafique.pythonanywhere.com/ — data workflow and analytics project.
+- **Student Management System:** https://student-manaagement-system.streamlit.app/ — live student management application.
 - **FastAPI CSV Data Pipeline** — API-based CSV processing (38,964 rows × 22 columns).
 - **Used-Car Dataset Analysis & Model Training** — data science and machine learning.
 - **Employee Attrition Predictor** — predictive modelling.
@@ -41,9 +41,9 @@ pip install -r requirements.txt
 streamlit run main.py
 ```
 
-## Profile photo
+## Hero artwork
 
-Place a portrait at `assets/profile.jpg`. The app also recognizes `profile.jpeg`, `profile.png` and `profile.webp` in the same folder. If no photo is present, a clean initials placeholder is displayed.
+The portfolio includes a custom SVG illustration at `assets/hero.svg`, showing a developer working on a laptop in a futuristic coding workspace. The illustration is embedded by the Streamlit app at runtime.
 
 ## Built with
 
