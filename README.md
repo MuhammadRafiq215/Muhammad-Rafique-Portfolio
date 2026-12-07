@@ -18,6 +18,10 @@ A modern, responsive personal portfolio for **Muhammad Rafique (Rafiquee)**, an 
 - **Iris Flower Classification** — supervised learning.
 - **Car Classification & Gold Dataset Analysis** — classification and data analysis.
 
+## Additional portfolio pages
+- **Project Lab** — focused project summaries and simplified architecture flows.
+- **GitHub Showcase** — direct access to the GitHub profile, repositories and live applications.
+
 ## Experience and learning
 The portfolio also highlights internship exposure, Alkhidmat digital volunteering, Saylani / SMIT AI & Data Science training, education and selected certificates.
 
