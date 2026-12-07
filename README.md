@@ -34,12 +34,14 @@ streamlit run main.py
 \`\`\`
 
 ## Design system
-- Deep graphite and forest-green foundation
-- Emerald and mint highlights with warm champagne accents
-- Editorial typography, persistent sidebar navigation and responsive layouts
-- Responsive layout and reduced-motion support
-- Animated hero treatment, project filtering, skill indicators and high-level architecture diagrams
-- Custom SVG hero artwork featuring a developer working at a laptop
+- Deep midnight-blue foundation with cyan, electric violet, magenta, mint and gold accents
+- Glass-inspired project cards, gradient highlights and layered ambient backgrounds
+- Manrope and DM Sans typography, responsive layouts and reduced-motion support
+- Custom neon AI-workspace SVG hero artwork
+- Persistent sidebar navigation across all portfolio pages
+- Interactive project search and category filters
+- At-a-glance portfolio metrics and a current-focus section
+- Project Lab with simplified architecture flows and GitHub Showcase
 - A-Level subjects: Mathematics, Physics and Computer Science
 
 ## Built with
