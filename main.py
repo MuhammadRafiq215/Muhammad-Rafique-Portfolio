@@ -11,47 +11,47 @@ EMAIL = "mailto:muhammadrafiqcoder@gmail.com"
 
 CSS = """
 @import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap');
-:root{--bg:#0b1110;--panel:#121d1a;--line:rgba(179,220,198,.15);--text:#f3f6ef;--muted:#aab9ae;--mint:#73e0b2;--green:#27bd8a;--gold:#f1c77a;--sage:#b9d6c4}
-.stApp{background:radial-gradient(ellipse at 82% 5%,rgba(39,189,138,.17),transparent 30%),radial-gradient(ellipse at 8% 34%,rgba(241,199,122,.09),transparent 25%),linear-gradient(145deg,#0b1110,#0c1514 55%,#111b18);color:var(--text);font-family:'DM Sans',sans-serif}
+:root{--bg:#f4f3ee;--paper:#fffefa;--ink:#14231f;--muted:#65736d;--line:#dce3dc;--teal:#087f68;--lime:#b6e36a;--coral:#e77d5b;--navy:#10231e}
+.stApp{background:radial-gradient(ellipse at 88% 4%,rgba(182,227,106,.24),transparent 27%),radial-gradient(ellipse at 5% 30%,rgba(8,127,104,.08),transparent 25%),var(--bg);color:var(--ink);font-family:'DM Sans',sans-serif}
 header[data-testid="stHeader"]{background:transparent}#MainMenu,footer{visibility:hidden}
-.block-container{max-width:1240px;padding-top:1.2rem;padding-bottom:3.5rem}
-h1,h2,h3{font-family:'Manrope',sans-serif;color:var(--text);letter-spacing:-.045em}p{color:var(--muted);line-height:1.78}
-[data-testid="stSidebar"]{background:linear-gradient(180deg,#111d19,#0c1412 75%);border-right:1px solid var(--line)}
+.block-container{max-width:1240px;padding-top:1.15rem;padding-bottom:3.5rem}
+h1,h2,h3{font-family:'Manrope',sans-serif;color:var(--ink);letter-spacing:-.045em}p{color:var(--muted);line-height:1.78}
+[data-testid="stSidebar"]{background:linear-gradient(180deg,#10231e,#18372e);border-right:1px solid rgba(255,255,255,.12)}
 [data-testid="stSidebar"]>div{padding-top:1.4rem}
-[data-testid="stSidebar"] [data-testid="stMarkdownContainer"] p{font-size:12px}
-[data-testid="stSidebar"] a{color:#c3d9cb!important;text-decoration:none!important;font-weight:700}
-[data-testid="stSidebar"] a:hover{color:var(--mint)!important}
-[data-testid="stSidebar"] [data-testid="stPageLink"] a{border:1px solid var(--line);border-radius:11px;padding:9px 12px;background:rgba(255,255,255,.035)}
-.topbar{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:14px 19px;border:1px solid var(--line);border-radius:18px;background:rgba(17,29,25,.8);backdrop-filter:blur(18px);margin-bottom:22px;box-shadow:0 14px 50px rgba(0,0,0,.2)}
-.brand{font:800 15px Manrope;color:var(--text);letter-spacing:.04em}.brand span{color:var(--mint)}
-.navlinks{display:flex;gap:17px;flex-wrap:wrap}.navlinks a{font-size:10px;text-decoration:none;color:var(--muted);font-weight:800;letter-spacing:.08em}.navlinks a:hover{color:var(--gold)}
-.eyebrow,.kicker{font-size:10px;font-weight:800;letter-spacing:.22em;text-transform:uppercase;color:var(--mint)}
-.hero{padding:40px 0 56px;animation:rise .8s ease both}.hero h1{font-size:clamp(3.1rem,6.8vw,6rem);line-height:.97;letter-spacing:-.078em;margin:18px 0 20px}
-.gradient{background:linear-gradient(100deg,#f1c77a 0%,#73e0b2 52%,#d3e9d9 100%);-webkit-background-clip:text;background-clip:text;color:transparent}
-.lead{font-size:17px;max-width:700px;color:#c7d4cb;line-height:1.85}
-.pills,.tags{display:flex;gap:8px;flex-wrap:wrap;margin:20px 0}.pill,.tag{padding:7px 11px;border-radius:999px;border:1px solid var(--line);background:rgba(255,255,255,.045);font-size:10px;font-weight:700;color:#e1eee5}
-.btn{display:inline-block;text-decoration:none!important;padding:12px 16px;border-radius:12px;border:1px solid var(--line);background:rgba(255,255,255,.055);color:var(--text)!important;font-size:12px;font-weight:800;margin:3px 6px 3px 0;transition:.2s}
-.btn.primary{background:linear-gradient(110deg,#27bd8a,#168a67);color:#07140f!important;border-color:transparent;box-shadow:0 8px 28px rgba(39,189,138,.2)}.btn:hover{filter:brightness(1.12);transform:translateY(-2px)}
-.photo{position:relative;min-height:420px;border-radius:28px;border:1px solid rgba(115,224,178,.3);background:linear-gradient(145deg,#1a3028,#101a17 58%,#26342a);display:flex;align-items:center;justify-content:center;overflow:hidden;box-shadow:0 25px 90px rgba(0,0,0,.3);animation:float 7s ease-in-out infinite}
-.photo:after{content:'';position:absolute;inset:11px;border:1px solid rgba(255,255,255,.09);border-radius:20px;pointer-events:none}.photo img{width:100%;height:100%;min-height:420px;object-fit:cover}
-.section{padding:57px 0 14px;scroll-margin-top:25px}.section-kicker{font-size:10px;font-weight:800;letter-spacing:.2em;color:var(--mint);text-transform:uppercase}
+[data-testid="stSidebar"] [data-testid="stMarkdownContainer"] p{font-size:12px;color:#c5d5ce}
+[data-testid="stSidebar"] a{color:#e3f0e8!important;text-decoration:none!important;font-weight:700}
+[data-testid="stSidebar"] a:hover{color:var(--lime)!important}
+[data-testid="stSidebar"] [data-testid="stPageLink"] a{border:1px solid rgba(255,255,255,.14);border-radius:11px;padding:9px 12px;background:rgba(255,255,255,.055)}
+.topbar{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:14px 19px;border:1px solid var(--line);border-radius:17px;background:rgba(255,254,250,.88);backdrop-filter:blur(16px);margin-bottom:22px;box-shadow:0 12px 35px rgba(25,45,35,.06)}
+.brand{font:800 15px Manrope;color:var(--ink);letter-spacing:.04em}.brand span{color:var(--teal)}
+.navlinks{display:flex;gap:17px;flex-wrap:wrap}.navlinks a{font-size:10px;text-decoration:none;color:#66766d;font-weight:800;letter-spacing:.08em}.navlinks a:hover{color:var(--teal)}
+.eyebrow,.kicker{font-size:10px;font-weight:800;letter-spacing:.22em;text-transform:uppercase;color:var(--teal)}
+.hero{padding:40px 0 56px;animation:rise .7s ease both}.hero h1{font-size:clamp(3.1rem,6.8vw,6rem);line-height:.97;letter-spacing:-.078em;margin:18px 0 20px}
+.gradient{background:linear-gradient(100deg,#087f68 0%,#4b9c79 52%,#d16e4f 100%);-webkit-background-clip:text;background-clip:text;color:transparent}
+.lead{font-size:17px;max-width:700px;color:#46574f;line-height:1.85}
+.pills,.tags{display:flex;gap:8px;flex-wrap:wrap;margin:20px 0}.pill,.tag{padding:7px 11px;border-radius:999px;border:1px solid #d8e3d9;background:#fffefa;font-size:10px;font-weight:700;color:#29443a}
+.btn{display:inline-block;text-decoration:none!important;padding:12px 16px;border-radius:11px;border:1px solid #cdd9d0;background:#fffefa;color:var(--ink)!important;font-size:12px;font-weight:800;margin:3px 6px 3px 0;transition:.2s}
+.btn.primary{background:var(--teal);color:#fff!important;border-color:var(--teal);box-shadow:0 8px 24px rgba(8,127,104,.18)}.btn:hover{filter:brightness(1.08);transform:translateY(-2px)}
+.photo{position:relative;min-height:420px;border-radius:26px;border:1px solid #d6e0d7;background:linear-gradient(145deg,#d8e8dc,#f8e8d9 58%,#dbe8dc);display:flex;align-items:center;justify-content:center;overflow:hidden;box-shadow:0 22px 65px rgba(25,45,35,.11);animation:float 7s ease-in-out infinite}
+.photo:after{content:'';position:absolute;inset:11px;border:1px solid rgba(16,35,30,.12);border-radius:19px;pointer-events:none}.photo img{width:100%;height:100%;min-height:420px;object-fit:cover}
+.section{padding:57px 0 14px;scroll-margin-top:25px}.section-kicker{font-size:10px;font-weight:800;letter-spacing:.2em;color:var(--teal);text-transform:uppercase}
 .section-title{font:800 clamp(2rem,4.4vw,3.35rem)/1.05 Manrope;letter-spacing:-.06em;margin:10px 0}.section-desc{max-width:740px;color:var(--muted);margin-bottom:24px}
-.panel,.project,.skill,.cert{height:100%;padding:22px;border:1px solid var(--line);border-radius:22px;background:linear-gradient(145deg,rgba(25,42,34,.94),rgba(15,25,21,.96));box-shadow:0 14px 45px rgba(0,0,0,.14)}
+.panel,.project,.skill,.cert{height:100%;padding:22px;border:1px solid var(--line);border-radius:20px;background:rgba(255,254,250,.92);box-shadow:0 12px 35px rgba(25,45,35,.045)}
 .panel h3,.project h3,.skill h3,.cert h3{font-size:17px;margin:0 0 10px}.panel p,.project p,.skill p,.cert p{font-size:12px;margin:0}
 .project{display:flex;flex-direction:column;gap:11px;min-height:265px;transition:transform .22s ease,border-color .22s ease,box-shadow .22s ease}
-.project:hover{border-color:rgba(115,224,178,.5);transform:translateY(-5px);box-shadow:0 18px 48px rgba(0,0,0,.24)}
-.project .type{font-size:9px;letter-spacing:.16em;text-transform:uppercase;color:var(--mint);font-weight:800}.project .tags{margin:0}.tag{font-size:9px;padding:5px 8px}.project a{font-size:11px;color:var(--gold);font-weight:800;text-decoration:none}
-.project-icon{height:82px;border-radius:15px;background:linear-gradient(120deg,rgba(39,189,138,.18),rgba(241,199,122,.12),rgba(115,224,178,.13));border:1px solid rgba(179,220,198,.14);display:flex;align-items:center;justify-content:center;font:800 28px Manrope;color:#bdebd3;letter-spacing:-.08em}
-.skill{padding:18px;min-height:132px}.skill h3{font-size:14px}.skill p{font-size:11px}.skillbar{height:5px;border-radius:8px;background:#293a32;margin-top:13px;overflow:hidden}.skillbar span{display:block;height:100%;border-radius:8px;background:linear-gradient(90deg,#27bd8a,#f1c77a);animation:fillbar 1.4s ease both}
-.timeline{border-left:1px solid rgba(115,224,178,.55);padding-left:19px;margin-top:17px}.event{position:relative;padding:0 0 22px}.event:before{content:'';position:absolute;left:-24px;top:5px;width:9px;height:9px;border-radius:50%;background:#73e0b2;box-shadow:0 0 15px rgba(115,224,178,.55)}
-.event strong{font-size:13px;color:var(--text);display:block}.event span{font-size:10px;color:var(--gold)}.event p{font-size:11px;margin:5px 0 0}
-.edu{border:1px solid var(--line);border-radius:18px;padding:20px;background:var(--panel);height:100%}.edu strong{font:800 15px Manrope}.edu p{font-size:11px;margin:7px 0 0}
-.cert{padding:19px;min-height:145px}.cert-mark{font:800 10px Manrope;letter-spacing:.16em;color:var(--mint);margin-bottom:16px}
-.contact{padding:30px;border:1px solid rgba(115,224,178,.25);border-radius:24px;background:radial-gradient(ellipse at 90% 0%,rgba(39,189,138,.16),transparent 40%),linear-gradient(120deg,#1c3027,#15221c)}
+.project:hover{border-color:#80b9a0;transform:translateY(-5px);box-shadow:0 18px 42px rgba(25,45,35,.1)}
+.project .type{font-size:9px;letter-spacing:.16em;text-transform:uppercase;color:var(--teal);font-weight:800}.project .tags{margin:0}.tag{font-size:9px;padding:5px 8px}.project a{font-size:11px;color:#b65e42;font-weight:800;text-decoration:none}
+.project-icon{height:82px;border-radius:14px;background:linear-gradient(120deg,#e1f0e6,#f8e8dc,#e9f0d9);border:1px solid #e0e6dc;display:flex;align-items:center;justify-content:center;font:800 27px Manrope;color:#1b6d59;letter-spacing:-.08em}
+.skill{padding:18px;min-height:132px}.skill h3{font-size:14px}.skill p{font-size:11px}
+.timeline{border-left:1px solid #9cc8b1;padding-left:19px;margin-top:17px}.event{position:relative;padding:0 0 22px}.event:before{content:'';position:absolute;left:-24px;top:5px;width:9px;height:9px;border-radius:50%;background:#087f68;box-shadow:0 0 0 4px #e2f0e6}
+.event strong{font-size:13px;color:var(--ink);display:block}.event span{font-size:10px;color:#b65e42}.event p{font-size:11px;margin:5px 0 0}
+.edu{border:1px solid var(--line);border-radius:17px;padding:20px;background:var(--paper);height:100%}.edu strong{font:800 15px Manrope}.edu p{font-size:11px;margin:7px 0 0}
+.cert{padding:19px;min-height:145px}.cert-mark{font:800 10px Manrope;letter-spacing:.16em;color:var(--teal);margin-bottom:16px}
+.contact{padding:30px;border:1px solid #b9d4c4;border-radius:22px;background:radial-gradient(ellipse at 90% 0%,rgba(182,227,106,.25),transparent 40%),linear-gradient(120deg,#e1eee4,#fff5e9)}
 .footer{border-top:1px solid var(--line);margin-top:55px;padding-top:20px;text-align:center;font-size:10px;color:var(--muted)}
-.arch{display:flex;align-items:center;justify-content:center;gap:9px;flex-wrap:wrap;padding:19px;border:1px solid var(--line);border-radius:18px;background:rgba(15,25,21,.7)}.arch span{padding:10px 13px;border-radius:10px;background:#20352b;border:1px solid rgba(115,224,178,.18);font-size:10px;font-weight:800;color:#e3eee6}.arch b{color:#f1c77a;font-size:16px}
-div[data-testid="stSelectbox"] label{color:#dce9df;font-size:11px;font-weight:800}div[data-testid="stSelectbox"]>div>div{background:#14221b;border-color:var(--line);color:#fff}
-@keyframes rise{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:translateY(0)}}@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-7px)}}@keyframes fillbar{from{width:0}to{width:var(--bar-width)}}
+.arch{display:flex;align-items:center;justify-content:center;gap:9px;flex-wrap:wrap;padding:19px;border:1px solid var(--line);border-radius:17px;background:#fffefa}.arch span{padding:10px 13px;border-radius:9px;background:#e9f2eb;border:1px solid #d7e5d9;font-size:10px;font-weight:800;color:#24483b}.arch b{color:#b65e42;font-size:16px}
+div[data-testid="stSelectbox"] label{color:#29443a;font-size:11px;font-weight:800}div[data-testid="stSelectbox"]>div>div{background:#fffefa;border-color:#cdd9d0;color:var(--ink)}
+@keyframes rise{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:translateY(0)}}@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-7px)}}
 @media(max-width:760px){.navlinks{display:none}.hero{padding:20px 0 40px}.hero h1{font-size:3.15rem}.lead{font-size:15px}.photo,.photo img{min-height:285px}.topbar{margin-bottom:12px}.section{padding-top:42px}.project{min-height:230px}}
 @media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
 """
@@ -101,7 +101,7 @@ a,b=st.columns([1.15,.85],gap="large")
 with a:
     st.markdown('<div class="panel"><h3>Who I am</h3><p>I am an A-Level student with a growing passion for Artificial Intelligence, Data Science and software engineering. My learning journey combines formal study, independent exploration and practical application development across Python, data analysis and machine learning.</p><br><p>I believe strong technology is built through curiosity, careful problem-solving and consistent experimentation. That is why I focus on creating projects, documenting what I learn and improving each version.</p><br><p>My long-term direction is to study computing and artificial intelligence, deepen my technical foundations and contribute to useful, responsible technology.</p></div>',unsafe_allow_html=True)
 with b:
-    st.markdown('<div class="panel"><h3>What drives my work</h3><p><b style="color:#c4b5fd">01 · Learn</b><br>Strengthen foundations in mathematics, computing and AI.</p><br><p><b style="color:#8be9ff">02 · Build</b><br>Turn ideas into working applications and data-driven tools.</p><br><p><b style="color:#f0a6ff">03 · Contribute</b><br>Use technology, collaboration and education to create positive impact.</p></div>',unsafe_allow_html=True)
+    st.markdown('<div class="panel"><h3>What drives my work</h3><p><b style="color:#087f68">01 · Learn</b><br>Strengthen foundations in mathematics, computing and AI.</p><br><p><b style="color:#b65e42">02 · Build</b><br>Turn ideas into working applications and data-driven tools.</p><br><p><b style="color:#6b8b39">03 · Contribute</b><br>Use technology, collaboration and education to create positive impact.</p></div>',unsafe_allow_html=True)
 
 st.markdown('<div id="projects"></div>',unsafe_allow_html=True)
 heading("02 / Selected work","Built, tested, and evolving.","A selection of applications, data projects and machine-learning experiments. Open the live builds or explore the code behind my work.")
@@ -134,12 +134,11 @@ with st.expander("How selected projects are structured",expanded=False):
 
 st.markdown('<div id="skills"></div>',unsafe_allow_html=True)
 heading("03 / Technical toolkit","Tools behind the work.","A growing toolkit developed through coursework, experimentation and project-based practice.")
-skills=[("Programming","Python · SQL fundamentals · OOP · Problem solving",82),("Data & analytics","Pandas · NumPy · Data cleaning · EDA · CSV workflows",78),("Machine learning","Scikit-learn · Classification · Regression · Evaluation",66),("Web & backend","Streamlit · Flask · FastAPI · REST APIs · HTML/CSS",73),("Databases & tools","SQLAlchemy · Supabase · Git · GitHub · Notebooks",65),("AI & research","AI application concepts · Prompt design · Research workflows",62)]
+skills=[("Programming","Python · SQL fundamentals · OOP · Problem solving"),("Data & analytics","Pandas · NumPy · Data cleaning · EDA · CSV workflows"),("Machine learning","Scikit-learn · Classification · Regression · Evaluation"),("Web & backend","Streamlit · Flask · FastAPI · REST APIs · HTML/CSS"),("Databases & tools","SQLAlchemy · Supabase · Git · GitHub · Notebooks"),("AI & research","AI application concepts · Prompt design · Research workflows")]
 skill_cols=st.columns(3,gap="medium")
-for i,(name,description,level) in enumerate(skills):
+for i,(name,description) in enumerate(skills):
     with skill_cols[i%3]:
-        st.markdown(f'<div class="skill"><h3>{name}</h3><p>{description}</p><div class="skillbar"><span style="width:{level}%;--bar-width:{level}%"></span></div></div>',unsafe_allow_html=True)
-st.caption("Bars are self-assessed indicators of current familiarity, not test scores or professional proficiency ratings.")
+        st.markdown(f'<div class="skill"><h3>{name}</h3><p>{description}</p></div>',unsafe_allow_html=True)
 
 st.markdown('<div id="experience"></div>',unsafe_allow_html=True)
 heading("04 / Experience & community","Learning beyond the classroom.","Practical exposure through internships, volunteering and structured technology training.")
