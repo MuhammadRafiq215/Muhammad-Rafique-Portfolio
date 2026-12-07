@@ -11,46 +11,39 @@ EMAIL = "mailto:muhammadrafiqcoder@gmail.com"
 
 CSS = """
 @import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap');
-:root{--bg:#f4f3ee;--paper:#fffefa;--ink:#14231f;--muted:#65736d;--line:#dce3dc;--teal:#087f68;--lime:#b6e36a;--coral:#e77d5b;--navy:#10231e}
-.stApp{background:radial-gradient(ellipse at 88% 4%,rgba(182,227,106,.24),transparent 27%),radial-gradient(ellipse at 5% 30%,rgba(8,127,104,.08),transparent 25%),var(--bg);color:var(--ink);font-family:'DM Sans',sans-serif}
-header[data-testid="stHeader"]{background:transparent}#MainMenu,footer{visibility:hidden}
-.block-container{max-width:1240px;padding-top:1.15rem;padding-bottom:3.5rem}
+:root{--bg:#070b18;--paper:#10182b;--ink:#f3f6ff;--muted:#aab6d0;--line:rgba(148,169,221,.2);--cyan:#36e4f5;--violet:#9b78ff;--pink:#ff70bd;--gold:#ffc76a;--mint:#70f0bd}
+.stApp{background:radial-gradient(ellipse at 75% 2%,rgba(91,65,190,.25),transparent 30%),radial-gradient(ellipse at 5% 32%,rgba(0,194,218,.13),transparent 27%),radial-gradient(ellipse at 90% 65%,rgba(255,89,174,.09),transparent 28%),var(--bg);color:var(--ink);font-family:'DM Sans',sans-serif}
+header[data-testid="stHeader"]{background:transparent}#MainMenu,footer{visibility:hidden}.block-container{max-width:1320px;padding-top:1rem;padding-bottom:4rem}
 h1,h2,h3{font-family:'Manrope',sans-serif;color:var(--ink);letter-spacing:-.045em}p{color:var(--muted);line-height:1.78}
-[data-testid="stSidebar"]{background:linear-gradient(180deg,#10231e,#18372e);border-right:1px solid rgba(255,255,255,.12)}
-[data-testid="stSidebar"]>div{padding-top:1.4rem}
-[data-testid="stSidebar"] [data-testid="stMarkdownContainer"] p{font-size:12px;color:#c5d5ce}
-[data-testid="stSidebar"] a{color:#e3f0e8!important;text-decoration:none!important;font-weight:700}
-[data-testid="stSidebar"] a:hover{color:var(--lime)!important}
-[data-testid="stSidebar"] [data-testid="stPageLink"] a{border:1px solid rgba(255,255,255,.14);border-radius:11px;padding:9px 12px;background:rgba(255,255,255,.055)}
-.topbar{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:14px 19px;border:1px solid var(--line);border-radius:17px;background:rgba(255,254,250,.88);backdrop-filter:blur(16px);margin-bottom:22px;box-shadow:0 12px 35px rgba(25,45,35,.06)}
-.brand{font:800 15px Manrope;color:var(--ink);letter-spacing:.04em}.brand span{color:var(--teal)}
-.navlinks{display:flex;gap:17px;flex-wrap:wrap}.navlinks a{font-size:10px;text-decoration:none;color:#66766d;font-weight:800;letter-spacing:.08em}.navlinks a:hover{color:var(--teal)}
-.eyebrow,.kicker{font-size:10px;font-weight:800;letter-spacing:.22em;text-transform:uppercase;color:var(--teal)}
-.hero{padding:40px 0 56px;animation:rise .7s ease both}.hero h1{font-size:clamp(3.1rem,6.8vw,6rem);line-height:.97;letter-spacing:-.078em;margin:18px 0 20px}
-.gradient{background:linear-gradient(100deg,#087f68 0%,#4b9c79 52%,#d16e4f 100%);-webkit-background-clip:text;background-clip:text;color:transparent}
-.lead{font-size:17px;max-width:700px;color:#46574f;line-height:1.85}
-.pills,.tags{display:flex;gap:8px;flex-wrap:wrap;margin:20px 0}.pill,.tag{padding:7px 11px;border-radius:999px;border:1px solid #d8e3d9;background:#fffefa;font-size:10px;font-weight:700;color:#29443a}
-.btn{display:inline-block;text-decoration:none!important;padding:12px 16px;border-radius:11px;border:1px solid #cdd9d0;background:#fffefa;color:var(--ink)!important;font-size:12px;font-weight:800;margin:3px 6px 3px 0;transition:.2s}
-.btn.primary{background:var(--teal);color:#fff!important;border-color:var(--teal);box-shadow:0 8px 24px rgba(8,127,104,.18)}.btn:hover{filter:brightness(1.08);transform:translateY(-2px)}
-.photo{position:relative;min-height:420px;border-radius:26px;border:1px solid #d6e0d7;background:linear-gradient(145deg,#d8e8dc,#f8e8d9 58%,#dbe8dc);display:flex;align-items:center;justify-content:center;overflow:hidden;box-shadow:0 22px 65px rgba(25,45,35,.11);animation:float 7s ease-in-out infinite}
-.photo:after{content:'';position:absolute;inset:11px;border:1px solid rgba(16,35,30,.12);border-radius:19px;pointer-events:none}.photo img{width:100%;height:100%;min-height:420px;object-fit:cover}
-.section{padding:57px 0 14px;scroll-margin-top:25px}.section-kicker{font-size:10px;font-weight:800;letter-spacing:.2em;color:var(--teal);text-transform:uppercase}
-.section-title{font:800 clamp(2rem,4.4vw,3.35rem)/1.05 Manrope;letter-spacing:-.06em;margin:10px 0}.section-desc{max-width:740px;color:var(--muted);margin-bottom:24px}
-.panel,.project,.skill,.cert{height:100%;padding:22px;border:1px solid var(--line);border-radius:20px;background:rgba(255,254,250,.92);box-shadow:0 12px 35px rgba(25,45,35,.045)}
-.panel h3,.project h3,.skill h3,.cert h3{font-size:17px;margin:0 0 10px}.panel p,.project p,.skill p,.cert p{font-size:12px;margin:0}
-.project{display:flex;flex-direction:column;gap:11px;min-height:265px;transition:transform .22s ease,border-color .22s ease,box-shadow .22s ease}
-.project:hover{border-color:#80b9a0;transform:translateY(-5px);box-shadow:0 18px 42px rgba(25,45,35,.1)}
-.project .type{font-size:9px;letter-spacing:.16em;text-transform:uppercase;color:var(--teal);font-weight:800}.project .tags{margin:0}.tag{font-size:9px;padding:5px 8px}.project a{font-size:11px;color:#b65e42;font-weight:800;text-decoration:none}
-.project-icon{height:82px;border-radius:14px;background:linear-gradient(120deg,#e1f0e6,#f8e8dc,#e9f0d9);border:1px solid #e0e6dc;display:flex;align-items:center;justify-content:center;font:800 27px Manrope;color:#1b6d59;letter-spacing:-.08em}
-.skill{padding:18px;min-height:132px}.skill h3{font-size:14px}.skill p{font-size:11px}
-.timeline{border-left:1px solid #9cc8b1;padding-left:19px;margin-top:17px}.event{position:relative;padding:0 0 22px}.event:before{content:'';position:absolute;left:-24px;top:5px;width:9px;height:9px;border-radius:50%;background:#087f68;box-shadow:0 0 0 4px #e2f0e6}
-.event strong{font-size:13px;color:var(--ink);display:block}.event span{font-size:10px;color:#b65e42}.event p{font-size:11px;margin:5px 0 0}
-.edu{border:1px solid var(--line);border-radius:17px;padding:20px;background:var(--paper);height:100%}.edu strong{font:800 15px Manrope}.edu p{font-size:11px;margin:7px 0 0}
-.cert{padding:19px;min-height:145px}.cert-mark{font:800 10px Manrope;letter-spacing:.16em;color:var(--teal);margin-bottom:16px}
-.contact{padding:30px;border:1px solid #b9d4c4;border-radius:22px;background:radial-gradient(ellipse at 90% 0%,rgba(182,227,106,.25),transparent 40%),linear-gradient(120deg,#e1eee4,#fff5e9)}
-.footer{border-top:1px solid var(--line);margin-top:55px;padding-top:20px;text-align:center;font-size:10px;color:var(--muted)}
-.arch{display:flex;align-items:center;justify-content:center;gap:9px;flex-wrap:wrap;padding:19px;border:1px solid var(--line);border-radius:17px;background:#fffefa}.arch span{padding:10px 13px;border-radius:9px;background:#e9f2eb;border:1px solid #d7e5d9;font-size:10px;font-weight:800;color:#24483b}.arch b{color:#b65e42;font-size:16px}
-div[data-testid="stSelectbox"] label{color:#29443a;font-size:11px;font-weight:800}div[data-testid="stSelectbox"]>div>div{background:#fffefa;border-color:#cdd9d0;color:var(--ink)}
+[data-testid="stSidebar"]{background:linear-gradient(180deg,#080d1d,#10162b 55%,#17132e);border-right:1px solid rgba(130,163,240,.2)}
+[data-testid="stSidebar"]>div{padding-top:1.4rem}[data-testid="stSidebar"] [data-testid="stMarkdownContainer"] p{font-size:12px;color:#aebbd4}
+[data-testid="stSidebar"] a{color:#e6efff!important;text-decoration:none!important;font-weight:700}[data-testid="stSidebar"] a:hover{color:var(--cyan)!important}
+[data-testid="stSidebar"] [data-testid="stPageLink"] a{border:1px solid rgba(117,160,241,.2);border-radius:11px;padding:9px 12px;background:rgba(255,255,255,.045)}
+.topbar{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:14px 19px;border:1px solid var(--line);border-radius:17px;background:rgba(13,20,39,.82);backdrop-filter:blur(18px);margin-bottom:22px;box-shadow:0 15px 45px rgba(0,0,0,.2)}
+.brand{font:800 15px Manrope;color:#f5f7ff;letter-spacing:.04em}.brand span{color:var(--cyan)}.navlinks{display:flex;gap:17px;flex-wrap:wrap}.navlinks a{font-size:10px;text-decoration:none;color:#aab6d0;font-weight:800;letter-spacing:.08em}.navlinks a:hover{color:var(--cyan)}
+.eyebrow,.kicker{font-size:10px;font-weight:800;letter-spacing:.22em;text-transform:uppercase;color:var(--cyan)}
+.hero{padding:35px 0 42px;animation:rise .7s ease both}.hero h1{font-size:clamp(3.1rem,6.8vw,6.2rem);line-height:.94;letter-spacing:-.08em;margin:18px 0 20px}
+.gradient{background:linear-gradient(100deg,#36e4f5 0%,#8b83ff 42%,#ff70bd 76%,#ffc76a 100%);-webkit-background-clip:text;background-clip:text;color:transparent}.lead{font-size:17px;max-width:710px;color:#c0cbe2;line-height:1.85}
+.pills,.tags{display:flex;gap:8px;flex-wrap:wrap;margin:20px 0}.pill,.tag{padding:7px 11px;border-radius:999px;border:1px solid rgba(118,177,239,.25);background:rgba(37,59,97,.35);font-size:10px;font-weight:700;color:#dceaff}
+.btn{display:inline-block;text-decoration:none!important;padding:12px 16px;border-radius:11px;border:1px solid rgba(115,174,242,.3);background:rgba(21,34,61,.82);color:#edf5ff!important;font-size:12px;font-weight:800;margin:3px 6px 3px 0;transition:.2s}.btn.primary{background:linear-gradient(105deg,#08bfd5,#7165ff 58%,#d35cba);color:#fff!important;border-color:transparent;box-shadow:0 8px 28px rgba(75,112,255,.25)}.btn:hover{filter:brightness(1.12);transform:translateY(-2px)}
+.photo{position:relative;min-height:420px;border-radius:27px;border:1px solid rgba(96,210,255,.28);background:radial-gradient(circle at 65% 38%,rgba(82,86,255,.27),transparent 42%),linear-gradient(145deg,#101a35,#171333 65%,#092538);display:flex;align-items:center;justify-content:center;overflow:hidden;box-shadow:0 25px 75px rgba(0,0,0,.34),0 0 40px rgba(51,180,255,.09);animation:float 7s ease-in-out infinite}
+.photo:after{content:'';position:absolute;inset:11px;border:1px solid rgba(98,210,255,.18);border-radius:19px;pointer-events:none}.photo img{width:100%;height:100%;min-height:420px;object-fit:cover}
+.section{padding:57px 0 14px;scroll-margin-top:25px}.section-kicker{font-size:10px;font-weight:800;letter-spacing:.2em;color:var(--cyan);text-transform:uppercase}.section-title{font:800 clamp(2rem,4.4vw,3.35rem)/1.05 Manrope;letter-spacing:-.06em;margin:10px 0;color:#f4f6ff}.section-desc{max-width:740px;color:var(--muted);margin-bottom:24px}
+.panel,.project,.skill,.cert{height:100%;padding:22px;border:1px solid var(--line);border-radius:20px;background:linear-gradient(145deg,rgba(21,31,57,.96),rgba(12,19,38,.96));box-shadow:0 12px 35px rgba(0,0,0,.15)}
+.panel h3,.project h3,.skill h3,.cert h3{font-size:17px;margin:0 0 10px;color:#f3f6ff}.panel p,.project p,.skill p,.cert p{font-size:12px;margin:0;color:#aebbd4}
+.project{display:flex;flex-direction:column;gap:11px;min-height:285px;transition:transform .22s ease,border-color .22s ease,box-shadow .22s ease}.project:hover{border-color:rgba(54,228,245,.65);transform:translateY(-5px);box-shadow:0 18px 42px rgba(26,130,202,.12),0 0 24px rgba(112,98,255,.09)}
+.project .type{font-size:9px;letter-spacing:.16em;text-transform:uppercase;color:var(--cyan);font-weight:800}.project .tags{margin:0}.tag{font-size:9px;padding:5px 8px}.project a{font-size:11px;color:var(--gold);font-weight:800;text-decoration:none}
+.project-icon{height:82px;border-radius:14px;background:linear-gradient(120deg,rgba(54,228,245,.18),rgba(155,120,255,.24),rgba(255,112,189,.18));border:1px solid rgba(125,173,255,.22);display:flex;align-items:center;justify-content:center;font:800 27px Manrope;color:#e7f8ff;letter-spacing:-.08em}
+.skill{padding:18px;min-height:132px;border-top:2px solid var(--cyan)}.skill:nth-child(3n+2){border-top-color:var(--violet)}.skill h3{font-size:14px}.skill p{font-size:11px}
+.timeline{border-left:1px solid rgba(89,206,240,.5);padding-left:19px;margin-top:17px}.event{position:relative;padding:0 0 22px}.event:before{content:'';position:absolute;left:-24px;top:5px;width:9px;height:9px;border-radius:50%;background:var(--cyan);box-shadow:0 0 0 4px rgba(54,228,245,.12)}
+.event strong{font-size:13px;color:#f3f6ff;display:block}.event span{font-size:10px;color:var(--pink)}.event p{font-size:11px;margin:5px 0 0}
+.edu{border:1px solid var(--line);border-radius:17px;padding:20px;background:linear-gradient(135deg,#151e38,#17152f);height:100%}.edu strong{font:800 15px Manrope;color:#f4f6ff}.edu p{font-size:11px;margin:7px 0 0}
+.cert{padding:19px;min-height:145px;border-top:2px solid var(--gold)}.cert-mark{font:800 10px Manrope;letter-spacing:.16em;color:var(--gold);margin-bottom:16px}
+.contact{padding:30px;border:1px solid rgba(92,211,244,.3);border-radius:22px;background:radial-gradient(ellipse at 90% 0%,rgba(155,120,255,.25),transparent 40%),linear-gradient(120deg,#122847,#24153a 70%,#30172f)}
+.footer{border-top:1px solid var(--line);margin-top:55px;padding-top:20px;text-align:center;font-size:10px;color:#8392b3}
+.arch{display:flex;align-items:center;justify-content:center;gap:9px;flex-wrap:wrap;padding:19px;border:1px solid var(--line);border-radius:17px;background:#0c1529}.arch span{padding:10px 13px;border-radius:9px;background:rgba(54,228,245,.1);border:1px solid rgba(54,228,245,.25);font-size:10px;font-weight:800;color:#dcf8ff}.arch b{color:var(--pink);font-size:16px}
+div[data-testid="stSelectbox"] label{color:#c8d8f2;font-size:11px;font-weight:800}div[data-testid="stSelectbox"]>div>div{background:#111d36;border-color:rgba(120,170,245,.3);color:#f3f6ff}div[data-testid="stTextInput"] input{background:#111d36;color:#f3f6ff;border:1px solid rgba(120,170,245,.3)}
+div[data-testid="stExpander"]{border:1px solid var(--line);border-radius:14px;background:rgba(16,25,47,.75)}[data-testid="stMetric"]{background:linear-gradient(135deg,rgba(26,44,78,.9),rgba(23,24,55,.9));border:1px solid var(--line);padding:16px;border-radius:15px}[data-testid="stMetricLabel"]{color:#9eafcf}[data-testid="stMetricValue"]{color:#f5f7ff}
 @keyframes rise{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:translateY(0)}}@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-7px)}}
 @media(max-width:760px){.navlinks{display:none}.hero{padding:20px 0 40px}.hero h1{font-size:3.15rem}.lead{font-size:15px}.photo,.photo img{min-height:285px}.topbar{margin-bottom:12px}.section{padding-top:42px}.project{min-height:230px}}
 @media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
@@ -68,7 +61,7 @@ with st.sidebar:
     st.page_link(ROOT / "pages" / "2_GitHub_Showcase.py",label="⌘ GitHub Showcase")
     st.markdown("---")
     st.markdown(f'<a href="{GITHUB}" target="_blank">GitHub ↗</a><br><a href="{LINKEDIN}" target="_blank">LinkedIn ↗</a><br><a href="{EMAIL}">Email ↗</a>',unsafe_allow_html=True)
-st.markdown('<meta name="description" content="Muhammad Rafique — A-Level student exploring Artificial Intelligence, Data Science and software engineering. Explore projects, skills and experience."><meta name="theme-color" content="#0b1110">', unsafe_allow_html=True)
+st.markdown('<meta name="description" content="Muhammad Rafique — A-Level student exploring Artificial Intelligence, Data Science and software engineering. Explore projects, skills and experience."><meta name="theme-color" content="#070b18">', unsafe_allow_html=True)
 
 def heading(number, title, description):
     st.markdown(f'<div class="section"><div class="section-kicker">{number}</div><div class="section-title">{title}</div><div class="section-desc">{description}</div></div>', unsafe_allow_html=True)
@@ -87,13 +80,19 @@ with nav_b:
     st.page_link(ROOT / "pages" / "2_GitHub_Showcase.py", label="⌘ GitHub Showcase")
 left, right = st.columns([1.5, 0.9], gap="large", vertical_alignment="center")
 with left:
-    st.markdown(f'<div class="hero"><div class="eyebrow">A-LEVEL STUDENT &nbsp;·&nbsp; AI & DATA SCIENCE &nbsp;·&nbsp; DEVELOPER</div><h1>Curiosity into<br><span class="gradient">real-world code.</span></h1><div class="lead">I’m Muhammad Rafique — an A-Level student exploring Artificial Intelligence, Data Science and software engineering. I learn by building practical projects, experimenting with data and turning ideas into useful digital products.</div><div class="pills"><span class="pill">Mathematics</span><span class="pill">Physics</span><span class="pill">Computer Science</span><span class="pill">Python</span><span class="pill">AI & Machine Learning</span><span class="pill">Data Analysis</span></div><a class="btn primary" href="#projects">Explore selected work ↗</a><a class="btn" href="{GITHUB}" target="_blank" rel="noopener">GitHub ↗</a><a class="btn" href="{LINKEDIN}" target="_blank" rel="noopener">LinkedIn ↗</a><p style="font-size:11px;margin-top:15px">Learn deliberately. Build thoughtfully. Keep improving.</p></div>', unsafe_allow_html=True)
+    st.markdown(f'<div class="hero"><div class="eyebrow">✦ A-LEVEL STUDENT &nbsp;·&nbsp; AI & DATA SCIENCE &nbsp;·&nbsp; SOFTWARE BUILDER</div><h1>Ideas into<br><span class="gradient">intelligent impact.</span></h1><div class="lead">I’m Muhammad Rafique — an A-Level student exploring Artificial Intelligence, Data Science and software engineering. I learn by building practical projects, experimenting with data and turning ideas into useful digital products.</div><div class="pills"><span class="pill">Mathematics</span><span class="pill">Physics</span><span class="pill">Computer Science</span><span class="pill">Python</span><span class="pill">AI & Machine Learning</span><span class="pill">Data Analysis</span></div><a class="btn primary" href="#projects">Explore selected work ↗</a><a class="btn" href="{GITHUB}" target="_blank" rel="noopener">GitHub ↗</a><a class="btn" href="{LINKEDIN}" target="_blank" rel="noopener">LinkedIn ↗</a><p style="font-size:11px;margin-top:15px">Think boldly. Build responsibly. Keep exploring.</p></div>', unsafe_allow_html=True)
 with right:
     if ART.exists():
         art_data = base64.b64encode(ART.read_bytes()).decode("utf-8")
         st.markdown(f'<div class="photo"><img src="data:image/svg+xml;base64,{art_data}" alt="Illustration of a young developer coding at a laptop in a futuristic workspace"></div>', unsafe_allow_html=True)
     else:
         st.markdown('<div class="photo"><div class="project-icon">MR.</div></div>', unsafe_allow_html=True)
+
+st.markdown('<div class="pills"><span class="pill">✦ Curious by design</span><span class="pill">⌘ Builder mindset</span><span class="pill">◈ Data-informed</span><span class="pill">✧ Always learning</span></div>',unsafe_allow_html=True)
+st.markdown('<div class="section-kicker">AT A GLANCE / THE WORK SO FAR</div>',unsafe_allow_html=True)
+metric_cols=st.columns(4,gap="medium")
+for col,(value,label) in zip(metric_cols,[("8+","Selected projects"),("3","Live applications"),("38,964","Rows in a data pipeline test"),("3","A-Level subjects")]):
+    with col: st.metric(label,value)
 
 st.markdown('<div id="about"></div>', unsafe_allow_html=True)
 heading("01 / About", "A builder’s mindset.", "A combination of academic study, independent learning and hands-on technology projects.")
@@ -104,7 +103,7 @@ with b:
     st.markdown('<div class="panel"><h3>What drives my work</h3><p><b style="color:#087f68">01 · Learn</b><br>Strengthen foundations in mathematics, computing and AI.</p><br><p><b style="color:#b65e42">02 · Build</b><br>Turn ideas into working applications and data-driven tools.</p><br><p><b style="color:#6b8b39">03 · Contribute</b><br>Use technology, collaboration and education to create positive impact.</p></div>',unsafe_allow_html=True)
 
 st.markdown('<div id="projects"></div>',unsafe_allow_html=True)
-heading("02 / Selected work","Built, tested, and evolving.","A selection of applications, data projects and machine-learning experiments. Open the live builds or explore the code behind my work.")
+heading("02 / Selected work","Ideas made tangible.","Explore live applications, data workflows and machine-learning experiments — each one a step in a continuous learning journey.")
 projects=[
 ("EduBridge AI","AI · EdTech · Live","An AI-powered education platform designed to support learners through subject-focused assistance, learning navigation and research-oriented tools.",["Python","Streamlit","Supabase","AI","APIs"],"https://educationbridge-ai.streamlit.app/","EDU"),
 ("Thor-Dataflow","Data workflows · Live","A data workflow application for uploading datasets, performing analysis and turning structured data into useful outputs.",["Python","Data processing","Analytics"],"https://muhammadrafique.pythonanywhere.com/","DATA"),
@@ -133,7 +132,7 @@ with st.expander("How selected projects are structured",expanded=False):
     st.caption("These are high-level portfolio diagrams, not claims that every project uses an identical internal architecture.")
 
 st.markdown('<div id="skills"></div>',unsafe_allow_html=True)
-heading("03 / Technical toolkit","Tools behind the work.","A growing toolkit developed through coursework, experimentation and project-based practice.")
+heading("03 / Technical toolkit","The tools I create with.","A growing stack across programming, data, AI and product development — built through coursework and hands-on experimentation.")
 skills=[("Programming","Python · SQL fundamentals · OOP · Problem solving"),("Data & analytics","Pandas · NumPy · Data cleaning · EDA · CSV workflows"),("Machine learning","Scikit-learn · Classification · Regression · Evaluation"),("Web & backend","Streamlit · Flask · FastAPI · REST APIs · HTML/CSS"),("Databases & tools","SQLAlchemy · Supabase · Git · GitHub · Notebooks"),("AI & research","AI application concepts · Prompt design · Research workflows")]
 skill_cols=st.columns(3,gap="medium")
 for i,(name,description) in enumerate(skills):
@@ -141,7 +140,7 @@ for i,(name,description) in enumerate(skills):
         st.markdown(f'<div class="skill"><h3>{name}</h3><p>{description}</p></div>',unsafe_allow_html=True)
 
 st.markdown('<div id="experience"></div>',unsafe_allow_html=True)
-heading("04 / Experience & community","Learning beyond the classroom.","Practical exposure through internships, volunteering and structured technology training.")
+heading("04 / Experience & community","Growing through experience.","Internships, digital volunteering and structured technology training that connect learning with real-world environments.")
 e1,e2=st.columns(2,gap="large")
 with e1:
     st.markdown('<div class="panel"><h3>Professional experience</h3><div class="timeline"><div class="event"><strong>Company Internship</strong><span>Multi-month experience</span><p>Practical exposure to website-related work, AI tasks and data analysis.</p></div><div class="event"><strong>Capsic Internship</strong><span>Two-month internship</span><p>Additional workplace exposure and practical learning through an internship experience.</p></div><div class="event"><strong>Call-centre Internship</strong><span>Workplace experience</span><p>Experience in a professional environment alongside exposure to website, AI and data-related tasks.</p></div></div></div>',unsafe_allow_html=True)
@@ -155,13 +154,20 @@ with x: st.markdown('<div class="edu"><strong>Cambridge International A Levels</
 with y: st.markdown('<div class="edu"><strong>Cambridge O Levels</strong><p>Completed as a private candidate</p><p>Cambridge International education</p></div>',unsafe_allow_html=True)
 st.markdown('<div style="height:12px"></div><div class="edu"><strong>Additional technical learning</strong><p>Artificial Intelligence & Data Science training — Saylani Mass IT Training (SMIT).</p></div>',unsafe_allow_html=True)
 
-heading("06 / Certifications & workshops","A habit of continuous learning.","Selected learning experiences and certificates.")
+st.markdown('<div id="now"></div>',unsafe_allow_html=True)
+heading("06 / Current direction","What I’m exploring now.","The interests connecting my studies, experiments and next projects.")
+now_cols=st.columns(3,gap="medium")
+now_items=[("AI & intelligent learning","Exploring useful AI experiences, learning tools and responsible product design.","#36e4f5"),("Data systems","Strengthening data preparation, APIs, analytics and reliable workflows.","#9b78ff"),("Software craftsmanship","Improving interfaces, maintainable Python applications and end-to-end delivery.","#ff70bd")]
+for col,(title,desc,accent) in zip(now_cols,now_items):
+    with col: st.markdown(f'<div class="panel" style="border-top:2px solid {accent}"><h3>{title}</h3><p>{desc}</p></div>',unsafe_allow_html=True)
+
+heading("07 / Certifications & workshops","A habit of continuous learning.","Selected learning experiences and certificates.")
 certs=[("HP","HP learning and skills certificate","01"),("Kaggle","Kaggle learning certificate","02"),("TED-Ed","TED-Ed Idea Workshop","03"),("Saylani / SMIT","AI & Data Science training","04")]
 cert_cols=st.columns(4,gap="small")
 for col,(name,detail,number) in zip(cert_cols,certs):
     with col: st.markdown(f'<div class="cert"><div class="cert-mark">LEARNING RECORD / {number}</div><h3>{name}</h3><p>{detail}</p></div>',unsafe_allow_html=True)
 
 st.markdown('<div id="contact"></div>',unsafe_allow_html=True)
-heading("07 / Contact","Let’s connect and build.","For collaboration, project discussions, learning opportunities or professional networking.")
+heading("08 / Contact","Let’s connect and build.","For collaboration, project discussions, learning opportunities or professional networking.")
 st.markdown(f'<div class="contact"><div class="eyebrow">MUHAMMAD RAFIQUE · RAFIQUEE</div><h2 style="font:800 32px Manrope;color:#f5f7ff;margin:12px 0">Good ideas deserve to be built.</h2><p>Explore my work, follow my learning journey or reach out through my professional profiles.</p><a class="btn primary" href="{LINKEDIN}" target="_blank" rel="noopener">Connect on LinkedIn ↗</a><a class="btn" href="{GITHUB}" target="_blank" rel="noopener">Explore GitHub ↗</a><a class="btn" href="{EMAIL}">Send an email ↗</a></div>',unsafe_allow_html=True)
 st.markdown('<div class="footer">© 2026 Muhammad Rafique · Designed with curiosity. Built with intention.</div>',unsafe_allow_html=True)
