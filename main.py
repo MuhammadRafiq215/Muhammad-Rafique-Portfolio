@@ -50,7 +50,7 @@ def heading(no,title,desc):
 def project(title,kind,desc,tech,url=None,label="View project ↗"):
  label=label or "View project ↗"
  tags="".join(f'<span class="tag">{t}</span>' for t in tech)
- link=f'<a href="{url}" target="_blank">{label}</a>' if url else '<span style="font-size:10px;color:#a8b2bf">Project details available on request</span>'
+ link=f'<a href="{url}" target="_blank">{label}</a>' if url else f'<a href="{GITHUB}?tab=repositories" target="_blank">Browse GitHub projects ↗</a>'
  st.markdown(f'<div class="project"><div class="type">{kind}</div><h3>{title}</h3><p>{desc}</p><div class="tags">{tags}</div>{link}</div>',unsafe_allow_html=True)
 
 st.markdown(f'<div class="topbar"><div class="brand">MR<span>.</span> MUHAMMAD RAFIQUE</div><div class="navlinks"><a href="#about">ABOUT</a><a href="#projects">PROJECTS</a><a href="#skills">SKILLS</a><a href="#experience">EXPERIENCE</a><a href="#education">EDUCATION</a><a href="#contact">CONTACT</a></div></div>',unsafe_allow_html=True)
@@ -77,8 +77,8 @@ projects=[
 ("Thor-Dataflow","Data engineering · Live application","A data workflow application for uploading datasets, performing analysis and turning structured data into useful outputs.",["Python","Data Processing","Analytics"],"https://muhammadrafique.pythonanywhere.com/","Open live application ↗"),
 ("Student Management System","Application development · Live","A web-based student management solution designed to organize student information and simplify essential academic administration workflows.",["Python","Streamlit","Application Development"],"https://student-manaagement-system.streamlit.app/","Open live application ↗"),
 ("FastAPI CSV Data Pipeline","Backend · Data processing","A CSV-processing pipeline tested on a dataset containing 38,964 rows and 22 columns, demonstrating API-based data handling and structured processing.",["Python","FastAPI","Pandas","REST API"],None,None),
-("Used-Car Dataset Analysis & Model Training","Data science · ML","A project exploring used-car data, preparing features and training models to investigate patterns in vehicle pricing.",["Python","Pandas","NumPy","Scikit-learn"],"https://github.com/MuhammadRafiq215/Used-Car-Dataset-Analysis-and-Model-Training",None),
-("Employee Attrition Predictor","Machine learning","A predictive modelling project exploring employee data and factors associated with attrition, from data preparation through model experimentation.",["Python","Pandas","Scikit-learn","ML"],"https://github.com/MuhammadRafiq215/EmployeeAttritionPredictor",None),
+("Used-Car Dataset Analysis & Model Training","Data science · ML","A project exploring used-car data, preparing features and training models to investigate patterns in vehicle pricing.",["Python","Pandas","NumPy","Scikit-learn"],None,None),
+("Employee Attrition Predictor","Machine learning","A predictive modelling project exploring employee data and factors associated with attrition, from data preparation through model experimentation.",["Python","Pandas","Scikit-learn","ML"],None,None),
 ("Iris Flower Classification","ML · Classification","A foundational classification project using flower measurements to explore supervised learning and model evaluation.",["Python","Pandas","Scikit-learn"],None,None),
 ("Car Classification & Gold Dataset Analysis","Data analysis · ML","Learning projects exploring structured datasets, classification workflows and practical data analysis techniques.",["Python","Pandas","Visualization","ML"],None,None),
 ]
