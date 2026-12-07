@@ -105,22 +105,110 @@ div[data-testid="stExpander"]{border:1px solid #e3ded3;border-radius:14px;backgr
 @keyframes slowSpin{to{transform:rotate(360deg)}}
 @keyframes marquee{to{transform:translateX(-50%)}}
 @media(max-width:760px){.navlinks{display:none}.hero{padding:18px 0 28px}.hero h1{font-size:3.4rem}.lead{font-size:14px}.hero-art img{min-height:260px}.topbar{margin-bottom:12px}.section{padding-top:40px}.project{min-height:250px}.contact{padding:24px}}
+
+/* Stronger colour visibility and layered surfaces */
+:root{--paper:#eee9dc;--white:#fff8e9;--ink:#171923;--muted:#454b5a;--line:#d9d1c3;--orange:#f34f2e;--blue:#2949e8;--lime:#d5f052;--violet:#8650e8;--aqua:#18a997;--pink:#ed5f98}
+.stApp{background:linear-gradient(135deg,#f2eee3 0%,#f7eadf 38%,#e9efff 72%,#f0e7fa 100%)!important;color:#171923!important}
+p{color:#454b5a!important}
+.lead{color:#353b49!important}
+.section-desc{color:#454b5a!important}
+.panel{background:linear-gradient(135deg,#fff5d9 0%,#ffebe1 100%)!important;border-color:#e0cfc0!important}
+.panel.accent-blue{background:linear-gradient(135deg,#e5edff,#e8e3ff)!important}
+.panel.accent-lime{background:linear-gradient(135deg,#eff6d8,#dcf3e9)!important}
+.project{background:linear-gradient(145deg,#fff4d8 0%,#ffe7e0 52%,#eee6ff 100%)!important;border-color:#dfd0c5!important}
+.project:nth-of-type(2n){background:linear-gradient(145deg,#e2edff 0%,#e8e2ff 52%,#fce5ef 100%)!important}
+.project .tag{background:rgba(255,255,255,.82)!important;border-color:#d8cfc5!important;color:#293044!important}
+.project-icon{box-shadow:inset 0 0 0 1px rgba(255,255,255,.22),0 8px 18px rgba(28,35,62,.13)}
+.project-icon span{filter:drop-shadow(0 2px 2px rgba(0,0,0,.12))}
+.skill{background:linear-gradient(145deg,#fff4d8,#e5f2ff 65%,#f0e6ff)!important;border-color:#d8d4d2!important}
+.cert{background:linear-gradient(145deg,#fff5df,#ffe8ef)!important;border-color:#e2d2ca!important}
+.edu{background:linear-gradient(145deg,#e7efff,#f0e7ff)!important;border-color:#d5d0e3!important}
+.hero-label,.pill{background:#fff9e9!important;border-color:#cfc5b5!important;color:#293044!important}
+.btn.primary{background:linear-gradient(100deg,#f34f2e,#f47a3c)!important;border-color:#d94429!important;color:#fff!important}
+.btn:not(.primary){background:#fff8e9!important;color:#202638!important;border-color:#cfc5b5!important}
+.contact{background:linear-gradient(115deg,#1d2948 0%,#3b2c61 55%,#244c5b 100%)!important;border:1px solid #59678c}
+.marquee{background:linear-gradient(90deg,#d9f052,#ffb98b 45%,#a8e8df 100%)!important;border-color:#c9c3b5!important}
+.marquee span{color:#202638!important;font-weight:700}
+[data-testid="stMetric"]{background:linear-gradient(140deg,#fff4d9,#e8edff)!important;border-color:#d6ccbd!important}
+[data-testid="stMetricLabel"]{color:#414758!important}[data-testid="stMetricValue"]{color:#171923!important}
+[data-testid="stSelectbox"] label,[data-testid="stTextInput"] label{color:#343b4d!important}
+[data-testid="stSelectbox"]>div>div,[data-testid="stTextInput"] input{background:#fff9ec!important;color:#202638!important;border-color:#bdb5a8!important}
+
+/* High-contrast, colourful portfolio navigation */
+[data-testid="stSidebar"]{
+ background:linear-gradient(165deg,#18213d 0%,#202b4b 48%,#30234d 100%)!important;
+ border-right:1px solid #475477!important;
+ box-shadow:12px 0 40px rgba(20,25,45,.10);
+}
+[data-testid="stSidebar"]>div{padding:1.1rem .85rem 1.3rem}
+[data-testid="stSidebar"] [data-testid="stMarkdownContainer"] p{color:#d5dced!important}
+[data-testid="stSidebar"] [data-testid="stMarkdownContainer"] strong{color:#f6f4ec!important;letter-spacing:.12em;font:700 9px 'DM Mono',monospace}
+[data-testid="stSidebar"] a{color:#f8f5ec!important;text-decoration:none!important;font-weight:700!important}
+[data-testid="stSidebar"] a:hover{color:#d7f45b!important}
+[data-testid="stSidebar"] [data-testid="stPageLink"] a{
+ display:flex;align-items:center;gap:9px;background:linear-gradient(110deg,#303c60,#273451)!important;
+ border:1px solid #566487!important;border-radius:12px!important;padding:11px 13px!important;
+ color:#fff!important;transition:transform .2s,background .2s,border-color .2s,box-shadow .2s;
+ box-shadow:0 4px 12px rgba(0,0,0,.12)
+}
+[data-testid="stSidebar"] [data-testid="stPageLink"] a:hover{
+ transform:translateX(4px);background:linear-gradient(100deg,#ff6846,#ef4e39)!important;
+ border-color:#ff967e!important;box-shadow:0 7px 18px rgba(255,91,53,.22);color:#fff!important
+}
+[data-testid="stSidebar"] hr{border-color:#485477!important;margin:14px 0!important}
+.sidebar-brand{display:flex;align-items:center;justify-content:space-between;padding:8px 4px 17px}
+.sidebar-monogram{font:700 25px 'Space Grotesk';letter-spacing:-.08em;color:#fff}
+.sidebar-monogram span{color:#ff744e}
+.sidebar-edition{font:500 8px 'DM Mono';letter-spacing:.15em;color:#b7c2dc}
+.sidebar-profile{padding:15px;border:1px solid #536184;border-radius:17px;background:linear-gradient(145deg,#344366,#272f50 70%,#3c2d58);box-shadow:0 12px 26px rgba(0,0,0,.16);margin:0 0 18px}
+.sidebar-avatar{width:42px;height:42px;border-radius:13px;display:flex;align-items:center;justify-content:center;background:linear-gradient(135deg,#ff744e,#ffbd68 48%,#d7f45b);color:#202943;font:700 17px 'Space Grotesk';box-shadow:0 5px 16px rgba(255,116,78,.25)}
+.sidebar-name{font:700 14px 'Space Grotesk';color:#fff;margin-top:12px}
+.sidebar-role{font:500 10px 'DM Sans';color:#d1d8e8;margin-top:4px;line-height:1.5}
+.sidebar-status{display:inline-flex;align-items:center;gap:7px;margin-top:12px;padding:6px 9px;border-radius:999px;background:#263f49;color:#bdf5d8;font:500 8px 'DM Mono';letter-spacing:.08em}
+.sidebar-status:before{content:'';width:6px;height:6px;border-radius:50%;background:#5ee0a5;box-shadow:0 0 0 4px rgba(94,224,165,.12)}
+.sidebar-section-label{font:500 9px 'DM Mono';letter-spacing:.16em;color:#aebbd8;margin:18px 4px 9px}
+.sidebar-anchor{display:flex;align-items:center;gap:10px;padding:9px 11px;margin:4px 0;border-radius:10px;color:#e8edf8!important;font:600 11px 'DM Sans';transition:all .2s;border:1px solid transparent}
+.sidebar-anchor .nav-icon{width:22px;height:22px;border-radius:7px;display:inline-flex;align-items:center;justify-content:center;background:#3a4667;color:#d7f45b;font-size:11px}
+.sidebar-anchor:hover{background:#344263;border-color:#5c6b90;transform:translateX(3px)}
+.sidebar-socials{display:flex;gap:7px;flex-wrap:wrap;margin:5px 0 12px}
+.sidebar-socials a{padding:8px 10px;border:1px solid #536184;border-radius:9px;background:#263451;font:700 9px 'DM Mono';color:#edf1fa!important;transition:all .2s}
+.sidebar-socials a:hover{background:#d7f45b;color:#1c243a!important;border-color:#d7f45b;transform:translateY(-2px)}
+.sidebar-bottom-label{font:500 9px 'DM Mono';letter-spacing:.16em;color:#ffb69f;margin:10px 4px 9px}
+.sidebar-bottom-note{font:400 9px 'DM Sans';color:#aebbd8;margin:0 4px 8px}
+
+.topbar{background:linear-gradient(100deg,#fff9eb,#f8e9df 55%,#e9edff)!important;border-color:#d9d0c2!important}
+.art-sticker.one{background:#d5f052!important;color:#202638!important}
+.art-sticker.two{background:#2949e8!important;color:#fff!important}
+.project{transform-style:preserve-3d}
+.project:before{content:'';position:absolute;inset:-1px;z-index:0;pointer-events:none;background:linear-gradient(110deg,transparent 20%,rgba(255,255,255,.7) 45%,transparent 68%);transform:translateX(-130%);transition:transform .7s ease}
+.project:hover:before{transform:translateX(130%)}
+.project:hover .project-icon{transform:translateY(-3px) rotate(-2deg) scale(1.025);filter:saturate(1.2)}
+.project-icon{transition:transform .3s cubic-bezier(.2,.8,.2,1),filter .3s}
+.skill:hover{box-shadow:0 14px 30px rgba(39,49,86,.14);border-color:#a9b8e4}
+.btn:focus-visible,a:focus-visible,button:focus-visible{outline:3px solid #f34f2e!important;outline-offset:3px!important}
+@keyframes colourPulse{0%,100%{filter:saturate(1)}50%{filter:saturate(1.35)}}
+@keyframes revealUp{from{opacity:0;transform:translateY(32px)}to{opacity:1;transform:translateY(0)}}
+@keyframes softGlow{0%,100%{box-shadow:0 0 0 0 rgba(243,79,46,0)}50%{box-shadow:0 0 0 7px rgba(243,79,46,.10)}}
+.hero-label{animation:softGlow 3.8s ease-in-out infinite}
+.section-title{animation:revealUp .7s both}
+@supports (animation-timeline:view()){.section-title{animation:revealUp linear both;animation-timeline:view();animation-range:entry 0% entry 42%}}
+@media(max-width:760px){.stApp{background:linear-gradient(160deg,#f2eee3,#f9e8df 50%,#e8edff)!important}.project{min-height:265px}.sidebar-profile{padding:12px}}
 @media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+
 """
 st.markdown(f"<style>{CSS}</style>", unsafe_allow_html=True)
 
 with st.sidebar:
-    st.markdown('<div style="font:700 23px Space Grotesk;color:#fff">MR<span style="color:#ff5b35">.</span></div><div style="font:500 9px DM Mono;letter-spacing:.18em;color:#aeb6cb;margin:2px 0 18px">PORTFOLIO / 2026</div>', unsafe_allow_html=True)
-    st.markdown('<div style="padding:14px;border:1px solid #3c4667;border-radius:14px;background:#202943;margin-bottom:18px"><div style="font-weight:800;color:#fff">Muhammad Rafique</div><div style="font-size:11px;color:#c2c8d8;margin-top:5px">A-Level Student · AI & Data Science</div><div style="font:500 10px DM Mono;color:#d7f45b;margin-top:10px">● BUILDING & LEARNING</div></div>', unsafe_allow_html=True)
-    st.markdown("**NAVIGATION**")
-    for label, anchor in [("⌂  Overview","#top"),("✳  About","#about"),("▦  Projects","#projects"),("⌘  Skills","#skills"),("◷  Experience","#experience"),("▤  Education","#education"),("✦  Now","#now"),("✉  Contact","#contact")]:
-        st.markdown(f'<a href="{anchor}" style="display:block;padding:9px 10px;margin:4px 0;border-radius:9px;background:#202943;font-size:12px">{label}</a>', unsafe_allow_html=True)
-    st.markdown("---")
-    st.markdown("**EXPLORE MORE**")
-    st.page_link(ROOT / "pages" / "1_Project_Lab.py", label="✦ Project Lab")
-    st.page_link(ROOT / "pages" / "2_GitHub_Showcase.py", label="⌘ GitHub Showcase")
-    st.markdown("---")
-    st.markdown(f'<a href="{GITHUB}" target="_blank">GitHub ↗</a><br><a href="{LINKEDIN}" target="_blank">LinkedIn ↗</a><br><a href="{EMAIL}">Email ↗</a>', unsafe_allow_html=True)
+    st.markdown('<div class="sidebar-brand"><div class="sidebar-monogram">MR<span>.</span></div><div class="sidebar-edition">PORTFOLIO / 2026</div></div>', unsafe_allow_html=True)
+    st.markdown('<div class="sidebar-profile"><div class="sidebar-avatar">MR</div><div class="sidebar-name">Muhammad Rafique</div><div class="sidebar-role">A-Level Student · AI & Data Science<br>Python · Software Builder</div><div class="sidebar-status">BUILDING & LEARNING</div></div>', unsafe_allow_html=True)
+    st.markdown('<div class="sidebar-section-label">EXPLORE THIS PAGE</div>', unsafe_allow_html=True)
+    for icon, label, anchor in [("⌂","Overview","#top"),("✳","About","#about"),("▦","Projects","#projects"),("⌘","Skills","#skills"),("◷","Experience","#experience"),("▤","Education","#education"),("✦","Current direction","#now"),("✉","Contact","#contact")]:
+        st.markdown(f'<a class="sidebar-anchor" href="{anchor}"><span class="nav-icon">{icon}</span>{label}</a>', unsafe_allow_html=True)
+    st.markdown('<div class="sidebar-section-label">FIND ME ELSEWHERE</div><div class="sidebar-socials"><a href="https://github.com/MuhammadRafiq215" target="_blank">GITHUB ↗</a><a href="https://www.linkedin.com/in/muhammad-rafique-ai" target="_blank">LINKEDIN ↗</a><a href="mailto:muhammadrafiqcoder@gmail.com">EMAIL ↗</a></div>', unsafe_allow_html=True)
+    st.markdown('<hr><div class="sidebar-bottom-label">PORTFOLIO PAGES</div><div class="sidebar-bottom-note">Jump between the main sections of my work.</div>', unsafe_allow_html=True)
+    st.page_link(ROOT / "main.py", label="⌂  Main")
+    st.page_link(ROOT / "pages" / "1_Project_Lab.py", label="✳  Project Lab")
+    st.page_link(ROOT / "pages" / "2_GitHub_Showcase.py", label="⌘  GitHub Showcase")
 
 st.markdown('<meta name="description" content="Muhammad Rafique — A-Level student exploring AI, Data Science and software engineering."><meta name="theme-color" content="#f6f3eb">', unsafe_allow_html=True)
 

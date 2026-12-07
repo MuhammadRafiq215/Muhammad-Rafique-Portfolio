@@ -2,6 +2,17 @@
 <title id="title">Ideas into intelligent impact</title>
 <desc id="desc">A colourful editorial illustration of a creative technology desk with a laptop, data charts, floating interface panels, abstract shapes and bright orange, cobalt, lime, violet and aqua details.</desc>
 <defs>
+<style>
+.float-slow{animation:floatSlow 6s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
+.float-fast{animation:floatFast 4.2s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
+.pulse-shape{animation:pulseShape 3.2s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
+.dash-flow{animation:dashFlow 8s linear infinite}
+@keyframes floatSlow{0%,100%{transform:translateY(0) rotate(0)}50%{transform:translateY(-13px) rotate(1.5deg)}}
+@keyframes floatFast{0%,100%{transform:translateY(0) rotate(0)}50%{transform:translateY(9px) rotate(-2deg)}}
+@keyframes pulseShape{0%,100%{transform:scale(1);opacity:1}50%{transform:scale(1.07);opacity:.82}}
+@keyframes dashFlow{to{stroke-dashoffset:-120}}
+@media(prefers-reduced-motion:reduce){.float-slow,.float-fast,.pulse-shape,.dash-flow{animation:none!important}}
+</style>
  <linearGradient id="paper" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fff7df"/><stop offset="1" stop-color="#e6e9ff"/></linearGradient>
  <linearGradient id="screen" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#222943"/><stop offset="1" stop-color="#3e57f4"/></linearGradient>
  <linearGradient id="orange" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#ff8054"/><stop offset="1" stop-color="#f04428"/></linearGradient>
@@ -14,9 +25,9 @@
 <circle cx="730" cy="120" r="160" fill="#d7f45b"/>
 <circle cx="110" cy="670" r="150" fill="#ffb8a4"/>
 <path d="M0 550C155 470 225 500 335 560S590 685 900 520V820H0Z" fill="#e6e8f8"/>
-<path d="M-20 220C100 80 230 75 330 155" fill="none" stroke="#ff5b35" stroke-width="7" stroke-linecap="round" stroke-dasharray="3 18"/>
-<path d="M590 70C710 5 850 80 905 190" fill="none" stroke="#3e57f4" stroke-width="5" stroke-linecap="round" stroke-dasharray="2 16"/>
-<g filter="url(#shadow)" transform="translate(68 145)">
+<path d="M-20 220C100 80 230 75 330 155" fill="none" stroke="#ff5b35" stroke-width="7" stroke-linecap="round" stroke-dasharray="3 18" class="dash-flow"/>
+<path d="M590 70C710 5 850 80 905 190" fill="none" stroke="#3e57f4" stroke-width="5" stroke-linecap="round" stroke-dasharray="2 16" class="dash-flow"/>
+<g class="float-slow" filter="url(#shadow)" transform="translate(68 145)">
  <rect x="0" y="0" width="250" height="175" rx="20" fill="#fffefa" stroke="#e4dfd5" stroke-width="2"/>
  <rect x="18" y="18" width="214" height="30" rx="9" fill="#f2f0e8"/>
  <circle cx="34" cy="33" r="5" fill="#ff5b35"/><circle cx="51" cy="33" r="5" fill="#d7f45b"/><circle cx="68" cy="33" r="5" fill="#4bdac8"/>
@@ -27,7 +38,7 @@
  <rect x="84" y="130" width="54" height="25" rx="7" fill="#d7f45b"/>
  <rect x="148" y="130" width="54" height="25" rx="7" fill="#4bdac8"/>
 </g>
-<g filter="url(#shadow)" transform="translate(612 205)">
+<g class="float-fast" filter="url(#shadow)" transform="translate(612 205)">
  <rect width="220" height="190" rx="22" fill="#202943"/>
  <text x="22" y="34" fill="#f6f3eb" font-family="Arial" font-size="13" font-weight="700">DATA / INSIGHTS</text>
  <path d="M25 145H195" stroke="#77809d" stroke-width="1"/>
@@ -38,7 +49,7 @@
  <path d="M36 66L82 51L121 36L169 48" fill="none" stroke="#ff83ad" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
  <circle cx="36" cy="66" r="5" fill="#ff83ad"/><circle cx="82" cy="51" r="5" fill="#ff83ad"/><circle cx="121" cy="36" r="5" fill="#ff83ad"/><circle cx="169" cy="48" r="5" fill="#ff83ad"/>
 </g>
-<g transform="translate(390 100)">
+<g class="pulse-shape" transform="translate(390 100)">
  <circle cx="0" cy="0" r="78" fill="#ff5b35"/>
  <path d="M-34 5L-7 32L42 -27" fill="none" stroke="#fffefa" stroke-width="13" stroke-linecap="round" stroke-linejoin="round"/>
 </g>
@@ -60,12 +71,12 @@
  <path d="M-35 300H570L530 335H5Z" fill="#aeb5cc"/>
  <path d="M210 307H330" stroke="#747e9c" stroke-width="6" stroke-linecap="round"/>
 </g>
-<g filter="url(#shadow)" transform="translate(60 520)">
+<g class="float-fast" filter="url(#shadow)" transform="translate(60 520)">
  <rect width="150" height="85" rx="18" fill="#d7f45b"/>
  <text x="75" y="34" fill="#202943" font-family="Arial" font-size="12" text-anchor="middle" font-weight="700">IDEA</text>
  <text x="75" y="61" fill="#202943" font-family="Arial" font-size="22" text-anchor="middle" font-weight="700">→ IMPACT</text>
 </g>
-<g filter="url(#shadow)" transform="translate(725 555)">
+<g class="float-slow" filter="url(#shadow)" transform="translate(725 555)">
  <rect width="120" height="120" rx="24" fill="#ff83ad"/>
  <circle cx="60" cy="60" r="35" fill="none" stroke="#fffefa" stroke-width="7"/>
  <path d="M60 25V95M25 60H95" stroke="#fffefa" stroke-width="7" stroke-linecap="round"/>

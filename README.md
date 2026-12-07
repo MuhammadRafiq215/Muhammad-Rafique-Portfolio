@@ -33,12 +33,12 @@ streamlit run main.py
 \`\`\`
 
 ## Design system
-- Warm editorial canvas with charcoal typography and vivid orange, cobalt, lime, violet, aqua and pink accents
+- High-contrast editorial canvas with visible warm cream, orange, cobalt, lime, violet, aqua and pink colour surfaces
 - Space Grotesk, DM Sans and DM Mono typography
 - Custom illustrated AI / data workspace hero artwork
-- Animated marquee, floating hero art, hover-responsive project cards and subtle entrance motion
+- Animated SVG hero elements, animated marquee, floating hero art, hover-responsive project cards, animated shine, scroll-triggered section reveals and reduced-motion support
 - Responsive layouts and reduced-motion accessibility support
-- Persistent sidebar navigation across all portfolio pages
+- Redesigned gradient sidebar with profile card, quick social links and all three page links grouped at the bottom
 - Interactive project search and category filters
 - At-a-glance portfolio metrics and a current-focus section
 - Project Lab with simplified architecture flows and GitHub Showcase
@@ -52,3 +52,12 @@ streamlit run main.py
 
 ---
 *Designed with curiosity. Built with intention.*
+
+
+### Interaction and accessibility refinements
+- Increased contrast for body copy, labels, controls and coloured cards.
+- Layered pastel colour blends so white surfaces are no longer the dominant visual treatment.
+- SVG artwork now has independent floating, pulsing and dashed-line motion.
+- Project cards respond to hover with a moving highlight and icon movement.
+- Section headings use scroll-timed reveal where supported, with graceful fallback.
+- Keyboard focus indicators and reduced-motion preferences are respected.

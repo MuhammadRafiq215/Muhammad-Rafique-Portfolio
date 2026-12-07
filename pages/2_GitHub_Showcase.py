@@ -25,13 +25,14 @@ h1{animation:rise .6s ease both}
 """, unsafe_allow_html=True)
 
 with st.sidebar:
-    st.markdown('<div style="font:700 22px Space Grotesk;color:#fff">MR<span style="color:#ff5b35">.</span></div><div style="font:500 9px DM Mono;letter-spacing:.18em;color:#aeb6cb;margin:2px 0 18px">PORTFOLIO / NAVIGATION</div>', unsafe_allow_html=True)
-    st.page_link(ROOT / "main.py", label="⌂ Portfolio Home")
-    st.page_link(ROOT / "pages" / "1_Project_Lab.py", label="✳ Project Lab")
-    st.markdown("**⌘ GitHub Showcase**")
-    st.markdown("---")
-    st.markdown('<a href="https://github.com/MuhammadRafiq215" target="_blank">GitHub ↗</a><br><a href="https://www.linkedin.com/in/muhammad-rafique-ai" target="_blank">LinkedIn ↗</a>', unsafe_allow_html=True)
-
+    st.markdown('<div class="sidebar-brand"><div class="sidebar-monogram">MR<span>.</span></div><div class="sidebar-edition">PORTFOLIO / 2026</div></div>', unsafe_allow_html=True)
+    st.markdown('<div class="sidebar-profile"><div class="sidebar-avatar">MR</div><div class="sidebar-name">Muhammad Rafique</div><div class="sidebar-role">A-Level Student · AI & Data Science<br>Python · Software Builder</div><div class="sidebar-status">BUILDING & LEARNING</div></div>', unsafe_allow_html=True)
+    st.markdown('<div class="sidebar-section-label">QUICK LINKS</div><a class="sidebar-anchor" href="https://github.com/MuhammadRafiq215" target="_blank"><span class="nav-icon">⌘</span>GitHub profile ↗</a><a class="sidebar-anchor" href="https://www.linkedin.com/in/muhammad-rafique-ai" target="_blank"><span class="nav-icon">in</span>LinkedIn profile ↗</a><a class="sidebar-anchor" href="mailto:muhammadrafiqcoder@gmail.com"><span class="nav-icon">✉</span>Send an email ↗</a>
+    st.markdown('<hr><div class="sidebar-bottom-label">PORTFOLIO PAGES</div><div class="sidebar-bottom-note">Jump between the main sections of my work.</div>', unsafe_allow_html=True)
+    st.page_link(ROOT / "main.py", label="⌂  Main")
+    st.page_link(ROOT / "pages" / "1_Project_Lab.py", label="✳  Project Lab")
+    st.page_link(ROOT / "pages" / "2_GitHub_Showcase.py", label="⌘  GitHub Showcase", disabled=True)
+ 
 PROFILE = "https://github.com/MuhammadRafiq215"
 REPOS = PROFILE + "?tab=repositories"
 st.markdown('<div class="kicker">Portfolio / Open-source workspace</div>', unsafe_allow_html=True)
