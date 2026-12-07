@@ -4,7 +4,7 @@ import streamlit as st
 
 st.set_page_config(page_title="Muhammad Rafique | AI & Data", page_icon="✦", layout="wide", initial_sidebar_state="collapsed")
 ROOT=Path(__file__).resolve().parent
-PHOTO=next((p for p in [ROOT/"assets/profile.jpg",ROOT/"assets/profile.jpeg",ROOT/"assets/profile.png",ROOT/"assets/profile.webp"] if p.exists()),None)
+ART=ROOT/"assets"/"hero.svg"
 GITHUB="https://github.com/MuhammadRafiq215"
 LINKEDIN="https://www.linkedin.com/in/muhammad-rafique-ai"
 EMAIL="mailto:muhammadrafiqcoder@gmail.com"
@@ -57,26 +57,25 @@ st.markdown(f'<div class="topbar"><div class="brand">MR<span>.</span> MUHAMMAD R
 
 left,right=st.columns([1.55,.85],gap="large",vertical_alignment="center")
 with left:
- st.markdown(f'<div class="hero"><div class="eyebrow">A-Level Student · AI & Data Science · Pakistan</div><h1>Curious mind.<br><span class="gold">Practical builder.</span><br><span class="cyan">Future-focused.</span></h1><div class="lead">I’m Muhammad Rafique — an A-Level student exploring Artificial Intelligence, Data Science and software engineering. I learn by building practical projects, experimenting with data and turning ideas into useful digital products.</div><div class="pills"><span class="pill">Mathematics</span><span class="pill">Computer Science</span><span class="pill">Python</span><span class="pill">AI & Machine Learning</span><span class="pill">Data Analysis</span></div><a class="btn primary" href="#projects">Explore my work ↗</a><a class="btn" href="{GITHUB}" target="_blank">GitHub ↗</a><a class="btn" href="{LINKEDIN}" target="_blank">LinkedIn ↗</a><p style="font-size:11px;margin-top:15px">From South Waziristan · Currently studying in Karachi, Pakistan</p></div>',unsafe_allow_html=True)
+ st.markdown(f'<div class="hero"><div class="eyebrow">A-Level Student · AI & Data Science · Developer</div><h1>Curious mind.<br><span class="gold">Practical builder.</span><br><span class="cyan">Future-focused.</span></h1><div class="lead">I’m Muhammad Rafique — an A-Level student exploring Artificial Intelligence, Data Science and software engineering. I learn by building practical projects, experimenting with data and turning ideas into useful digital products.</div><div class="pills"><span class="pill">Mathematics</span><span class="pill">Computer Science</span><span class="pill">Python</span><span class="pill">AI & Machine Learning</span><span class="pill">Data Analysis</span></div><a class="btn primary" href="#projects">Explore my work ↗</a><a class="btn" href="{GITHUB}" target="_blank">GitHub ↗</a><a class="btn" href="{LINKEDIN}" target="_blank">LinkedIn ↗</a><p style="font-size:11px;margin-top:15px">Learning, building and exploring what technology can make possible.</p></div>',unsafe_allow_html=True)
 with right:
- if PHOTO:
-  data=base64.b64encode(PHOTO.read_bytes()).decode()
-  ext=PHOTO.suffix.lower().replace(".",""); mime="jpeg" if ext=="jpg" else ext
-  st.markdown(f'<div class="photo"><img src="data:image/{mime};base64,{data}" alt="Muhammad Rafique"></div>',unsafe_allow_html=True)
+ if ART.exists():
+  art_data=base64.b64encode(ART.read_bytes()).decode("utf-8")
+  st.markdown(f'<div class="photo"><img src="data:image/svg+xml;base64,{art_data}" alt="Illustration of a young developer coding on a laptop"></div>',unsafe_allow_html=True)
  else: st.markdown('<div class="photo"><div class="initials">MR.</div></div>',unsafe_allow_html=True)
 
 st.markdown('<div id="about"></div>',unsafe_allow_html=True)
 heading("01 / About","A learner who builds.","My path combines formal study, independent learning and hands-on technology projects.")
 a,b=st.columns([1.15,.85],gap="large")
-with a: st.markdown('<div class="panel"><h3>My story</h3><p>I come from South Waziristan and am currently pursuing A-Level studies in Karachi. My interest in technology has grown into a practical learning journey across Python, data analysis, machine learning and application development.</p><br><p>I believe strong technology is built through curiosity, careful problem-solving and consistent experimentation. That is why I focus on creating projects, documenting what I learn and improving each version.</p><br><p>My long-term direction is to study computing and artificial intelligence, deepen my technical foundations and contribute to useful, responsible technology.</p></div>',unsafe_allow_html=True)
+with a: st.markdown('<div class="panel"><h3>My story</h3><p>I am an A-Level student with a growing passion for Artificial Intelligence, Data Science and software engineering. My learning journey combines academic study, independent exploration and practical application development across Python, data analysis and machine learning.</p><br><p>I believe strong technology is built through curiosity, careful problem-solving and consistent experimentation. That is why I focus on creating projects, documenting what I learn and improving each version.</p><br><p>My long-term direction is to study computing and artificial intelligence, deepen my technical foundations and contribute to useful, responsible technology.</p></div>',unsafe_allow_html=True)
 with b: st.markdown('<div class="panel"><h3>What drives me</h3><p><b style="color:#e9b75b">01 · Learning</b><br>Building strong foundations in mathematics, computing and AI.</p><br><p><b style="color:#78d7d0">02 · Creating</b><br>Turning ideas into working applications and data-driven tools.</p><br><p><b style="color:#a99aff">03 · Contributing</b><br>Using technology, collaboration and education to create positive impact.</p></div>',unsafe_allow_html=True)
 
 st.markdown('<div id="projects"></div>',unsafe_allow_html=True)
 heading("02 / Selected Work","Projects, not just promises.","A selection of applications, data projects and machine-learning experiments. Each project is a step in learning how to design, build and improve useful software.")
 projects=[
 ("EduBridge AI","AI · EdTech · Live","An AI-powered education platform designed to support learners through subject-focused assistance, learning navigation and research-oriented tools.",["Python","Streamlit","Supabase","AI","APIs"],"https://educationbridge-ai.streamlit.app/","Open live application ↗"),
-("Thor-Dataflow","Data engineering · Analytics","A data workflow project for uploading datasets, performing analysis and generating useful outputs from structured data.",["Python","Data Processing","Analytics"],"https://github.com/MuhammadRafiq215/Thor-Dataflow",None),
-("Student Management System","Application development","A Python-based student management application built with Flask and SQLAlchemy, focused on structured records and core management workflows.",["Python","Flask","SQLAlchemy","SQLite"],None,None),
+("Thor-Dataflow","Data engineering · Live application","A data workflow application for uploading datasets, performing analysis and turning structured data into useful outputs.",["Python","Data Processing","Analytics"],"https://muhammadrafique.pythonanywhere.com/","Open live application ↗"),
+("Student Management System","Application development · Live","A web-based student management solution designed to organize student information and simplify essential academic administration workflows.",["Python","Streamlit","Application Development"],"https://student-manaagement-system.streamlit.app/","Open live application ↗"),
 ("FastAPI CSV Data Pipeline","Backend · Data processing","A CSV-processing pipeline tested on a dataset containing 38,964 rows and 22 columns, demonstrating API-based data handling and structured processing.",["Python","FastAPI","Pandas","REST API"],None,None),
 ("Used-Car Dataset Analysis & Model Training","Data science · ML","A project exploring used-car data, preparing features and training models to investigate patterns in vehicle pricing.",["Python","Pandas","NumPy","Scikit-learn"],"https://github.com/MuhammadRafiq215/Used-Car-Dataset-Analysis-and-Model-Training",None),
 ("Employee Attrition Predictor","Machine learning","A predictive modelling project exploring employee data and factors associated with attrition, from data preparation through model experimentation.",["Python","Pandas","Scikit-learn","ML"],"https://github.com/MuhammadRafiq215/EmployeeAttritionPredictor",None),
@@ -106,7 +105,7 @@ with e2:
 st.markdown('<div id="education"></div>',unsafe_allow_html=True)
 heading("05 / Education","Strong foundations. Bigger questions.","My current academic focus is developing mathematical reasoning and computational thinking.")
 x,y=st.columns(2,gap="large")
-with x: st.markdown('<div class="edu"><strong>Cambridge International A Levels</strong><p>Current studies · Mathematics and Computer Science</p><p>Karachi, Pakistan</p></div>',unsafe_allow_html=True)
+with x: st.markdown('<div class="edu"><strong>Cambridge International A Levels</strong><p>Current studies · Mathematics and Computer Science</p><p>Mathematics · Computer Science</p></div>',unsafe_allow_html=True)
 with y: st.markdown('<div class="edu"><strong>Cambridge O Levels</strong><p>Completed as a private candidate</p><p>Cambridge International education</p></div>',unsafe_allow_html=True)
 st.markdown('<div style="height:12px"></div><div class="edu"><strong>Additional technical learning</strong><p>Artificial Intelligence & Data Science training — Saylani Mass IT Training (SMIT), Karachi.</p></div>',unsafe_allow_html=True)
 
