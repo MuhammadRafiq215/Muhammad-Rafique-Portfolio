@@ -2,54 +2,55 @@ from pathlib import Path
 import streamlit as st
 
 ROOT = Path(__file__).resolve().parent.parent
-
-st.set_page_config(page_title="Project Lab | Muhammad Rafique", page_icon="✦", layout="wide", initial_sidebar_state="expanded")
+st.set_page_config(page_title="Project Lab | Muhammad Rafique", page_icon="✳", layout="wide", initial_sidebar_state="expanded")
 st.markdown("""
 <style>
-@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@600;700;800&display=swap');
-.stApp{background:radial-gradient(ellipse at 82% 0%,rgba(100,71,218,.23),transparent 32%),radial-gradient(ellipse at 4% 35%,rgba(0,191,221,.12),transparent 27%),#070b18;color:#f3f6ff;font-family:'DM Sans',sans-serif}
+@import url('https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap');
+.stApp{background:#f6f3eb;color:#171923;font-family:'DM Sans',sans-serif}
 .block-container{max-width:1180px;padding-top:1.5rem;padding-bottom:3rem}
-h1,h2,h3{font-family:'Manrope',sans-serif;color:#f3f6ff;letter-spacing:-.04em}
-p{color:#aab6d0;line-height:1.78}
-[data-testid="stSidebar"]{background:linear-gradient(180deg,#080d1d,#10162b 55%,#17132e);border-right:1px solid rgba(130,163,240,.2)}
-[data-testid="stSidebar"] a{color:#e6efff!important;text-decoration:none!important;font-weight:700}
-[data-testid="stSidebar"] a:hover{color:#36e4f5!important}
-[data-testid="stSidebar"] [data-testid="stPageLink"] a{border:1px solid rgba(117,160,241,.2);border-radius:11px;padding:9px 12px;background:rgba(255,255,255,.045)}
-.kicker{color:#36e4f5;font-size:10px;font-weight:800;letter-spacing:.2em;text-transform:uppercase}
-.panel{padding:22px;border:1px solid rgba(148,169,221,.2);border-radius:19px;background:linear-gradient(145deg,rgba(21,31,57,.96),rgba(12,19,38,.96));margin:10px 0;box-shadow:0 12px 35px rgba(0,0,0,.15)}
-.flow{display:flex;gap:8px;align-items:center;justify-content:center;flex-wrap:wrap;padding:20px;border:1px solid rgba(148,169,221,.2);border-radius:16px;background:#0c1529}
-.flow span{padding:10px 13px;border:1px solid rgba(54,228,245,.25);border-radius:9px;background:rgba(54,228,245,.1);color:#dcf8ff;font-size:11px;font-weight:700}.flow b{color:#ff70bd}
-a{color:#ffc76a}
-div[data-testid="stSelectbox"]>div>div{background:#111d36;color:#f3f6ff;border-color:rgba(120,170,245,.3)}
-[data-testid="stButton"] button{background:linear-gradient(105deg,#08bfd5,#7165ff 58%,#d35cba);color:white;border:0;border-radius:11px;font-weight:800}
+h1,h2,h3{font-family:'Space Grotesk',sans-serif;color:#171923;letter-spacing:-.05em}
+p{color:#626675;line-height:1.75}
+[data-testid="stSidebar"]{background:#171d32;border-right:1px solid #2b3452}
+[data-testid="stSidebar"] a{color:#f7f4ec!important;text-decoration:none!important;font-weight:700}
+[data-testid="stSidebar"] a:hover{color:#d7f45b!important}
+[data-testid="stSidebar"] [data-testid="stPageLink"] a{border:1px solid #3c4667;border-radius:11px;padding:9px 12px;background:#202943}
+.kicker{color:#ff5b35;font:500 10px 'DM Mono';letter-spacing:.16em;text-transform:uppercase}
+.panel{padding:22px;border:1px solid #e5e0d6;border-radius:19px;background:#fffefa;margin:10px 0;box-shadow:0 8px 28px rgba(35,32,24,.045)}
+.flow{display:flex;gap:8px;align-items:center;justify-content:center;flex-wrap:wrap;padding:20px;border:1px solid #e5e0d6;border-radius:16px;background:#fffefa}
+.flow span{padding:10px 13px;border:1px solid #dedbd1;border-radius:9px;background:#f2f0e8;color:#323748;font-size:11px;font-weight:700}.flow b{color:#ff5b35}
+a{color:#3e57f4}
+div[data-testid="stSelectbox"]>div>div{background:#fffefa;color:#222638;border-color:#d9d4c8}
+[data-testid="stButton"] button{background:#ff5b35;color:white;border:0;border-radius:10px;font-weight:800}
+@keyframes rise{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:translateY(0)}}
+h1{animation:rise .6s ease both}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important}}
 </style>
 """, unsafe_allow_html=True)
 
 with st.sidebar:
-    st.markdown('<div style="font:800 21px Manrope;color:#f3f6ef">MR<span style="color:#b6e36a">.</span></div><div style="font-size:9px;letter-spacing:.2em;color:#c5d5ce;margin:2px 0 18px">PORTFOLIO / NAVIGATION</div>', unsafe_allow_html=True)
+    st.markdown('<div style="font:700 22px Space Grotesk;color:#fff">MR<span style="color:#ff5b35">.</span></div><div style="font:500 9px DM Mono;letter-spacing:.18em;color:#aeb6cb;margin:2px 0 18px">PORTFOLIO / NAVIGATION</div>', unsafe_allow_html=True)
     st.page_link(ROOT / "main.py", label="⌂ Portfolio Home")
-    st.markdown("**✦ Project Lab**")
+    st.markdown("**✳ Project Lab**")
     st.page_link(ROOT / "pages" / "2_GitHub_Showcase.py", label="⌘ GitHub Showcase")
     st.markdown("---")
     st.markdown('<a href="https://github.com/MuhammadRafiq215" target="_blank">GitHub ↗</a><br><a href="https://www.linkedin.com/in/muhammad-rafique-ai" target="_blank">LinkedIn ↗</a>', unsafe_allow_html=True)
 
-GITHUB = "https://github.com/MuhammadRafiq215"
-st.markdown('<div class="kicker">Portfolio / Deep dives</div>', unsafe_allow_html=True)
+st.markdown('<div class="kicker">Portfolio / Behind the builds</div>', unsafe_allow_html=True)
 st.title("Project Lab")
-st.write("A closer look at selected builds: the problem space, tools involved and simplified system flows. These portfolio summaries are designed to help visitors understand the work before exploring the code.")
+st.write("A closer look at selected projects, their purpose, the tools involved and simplified system flows.")
 
 items = {
     "EduBridge AI": {
         "kind": "AI · Education technology · Live",
-        "summary": "An AI-supported learning platform designed to bring subject-focused help, learning navigation and research tools into one student-facing experience.",
-        "stack": "Python · Streamlit · Supabase · AI services · external data APIs",
-        "flow": ["Learner", "Streamlit interface", "Learning modules", "AI / data services", "Supabase"],
+        "summary": "An AI-powered education platform designed to support learners through subject-focused assistance, learning navigation and research-oriented tools.",
+        "stack": "Python · Streamlit · Supabase · AI integrations · external data APIs",
+        "flow": ["Learner", "Streamlit interface", "Learning tools", "AI / data services", "Useful guidance"],
         "url": "https://educationbridge-ai.streamlit.app/",
-        "notes": ["Student-facing education experience", "Subject and learning-oriented navigation", "Research-oriented tools and external data integration", "Supabase used for authentication and profile-related storage"]
+        "notes": ["Subject-focused learning assistance", "Learning navigation and research-oriented tools", "Designed around responsible and useful educational support"]
     },
     "Thor-Dataflow": {
-        "kind": "Data workflows · Live application",
-        "summary": "A data workflow application centred on uploading structured files, analysing datasets and presenting useful outputs.",
+        "kind": "Data workflows · Live",
+        "summary": "A data workflow application for uploading datasets, performing analysis and presenting useful outputs.",
         "stack": "Python · data processing · analytics",
         "flow": ["Dataset upload", "Input checks", "Data processing", "Analysis", "Report / output"],
         "url": "https://muhammadrafique.pythonanywhere.com/",
@@ -95,5 +96,5 @@ for note in item["notes"]:
     st.markdown(f"- {note}")
 if item["url"]:
     st.link_button("Open live application", item["url"])
-st.link_button("Explore GitHub repositories", GITHUB + "?tab=repositories")
+st.link_button("Explore GitHub repositories", "https://github.com/MuhammadRafiq215?tab=repositories")
 st.caption("Architecture views are simplified explanatory diagrams. They do not imply unverified infrastructure, deployment details or performance claims.")

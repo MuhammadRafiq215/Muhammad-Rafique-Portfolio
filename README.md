@@ -23,10 +23,9 @@ A modern, responsive personal portfolio for **Muhammad Rafique (Rafiquee)**, an 
 - **GitHub Showcase** — direct access to the GitHub profile, repositories and live applications.
 
 ## Experience and learning
-The portfolio also highlights internship exposure, Alkhidmat digital volunteering, Saylani / SMIT AI & Data Science training, education and selected certificates.
+The portfolio highlights internship exposure, Alkhidmat digital volunteering, Saylani / SMIT AI & Data Science training, education and selected certificates.
 
 ## Run locally
-Create and activate a virtual environment, then install the dependencies:
 \`\`\`bash
 python -m venv .venv
 pip install -r requirements.txt
@@ -34,10 +33,11 @@ streamlit run main.py
 \`\`\`
 
 ## Design system
-- Deep midnight-blue foundation with cyan, electric violet, magenta, mint and gold accents
-- Glass-inspired project cards, gradient highlights and layered ambient backgrounds
-- Manrope and DM Sans typography, responsive layouts and reduced-motion support
-- Custom neon AI-workspace SVG hero artwork
+- Warm editorial canvas with charcoal typography and vivid orange, cobalt, lime, violet, aqua and pink accents
+- Space Grotesk, DM Sans and DM Mono typography
+- Custom illustrated AI / data workspace hero artwork
+- Animated marquee, floating hero art, hover-responsive project cards and subtle entrance motion
+- Responsive layouts and reduced-motion accessibility support
 - Persistent sidebar navigation across all portfolio pages
 - Interactive project search and category filters
 - At-a-glance portfolio metrics and a current-focus section
