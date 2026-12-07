@@ -48,6 +48,7 @@ st.markdown(f"<style>{CSS}</style>",unsafe_allow_html=True)
 def heading(no,title,desc):
  st.markdown(f'<div class="section"><div class="section-kicker">{no}</div><div class="section-title">{title}</div><div class="section-desc">{desc}</div></div>',unsafe_allow_html=True)
 def project(title,kind,desc,tech,url=None,label="View project ↗"):
+ label=label or "View project ↗"
  tags="".join(f'<span class="tag">{t}</span>' for t in tech)
  link=f'<a href="{url}" target="_blank">{label}</a>' if url else '<span style="font-size:10px;color:#a8b2bf">Project details available on request</span>'
  st.markdown(f'<div class="project"><div class="type">{kind}</div><h3>{title}</h3><p>{desc}</p><div class="tags">{tags}</div>{link}</div>',unsafe_allow_html=True)
