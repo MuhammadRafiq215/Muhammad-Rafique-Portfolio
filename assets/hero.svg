@@ -1,88 +1,70 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 760" role="img" aria-labelledby="title desc">
-<title id="title">A young developer building software in a modern studio</title>
-<desc id="desc">Premium editorial digital illustration of a young developer seated at a desk, hands on a glowing laptop keyboard, with code panels, data visualizations and a city skyline in a deep emerald and warm gold studio.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 900" role="img" aria-labelledby="title desc">
+<title id="title">Neon AI developer workspace</title><desc id="desc">A colourful futuristic creative coding studio with a glowing globe, layered code screens, a desk and abstract light trails.</desc>
 <defs>
- <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#101b17"/><stop offset=".52" stop-color="#15271f"/><stop offset="1" stop-color="#0b1210"/></linearGradient>
- <linearGradient id="screen" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#1e3d30"/><stop offset="1" stop-color="#0a1511"/></linearGradient>
- <linearGradient id="jacket" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#466957"/><stop offset=".55" stop-color="#233c30"/><stop offset="1" stop-color="#14231c"/></linearGradient>
- <linearGradient id="skin" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#d9a98b"/><stop offset="1" stop-color="#9d6856"/></linearGradient>
- <linearGradient id="gold" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#f1c77a"/><stop offset="1" stop-color="#73e0b2"/></linearGradient>
- <filter id="soft"><feGaussianBlur stdDeviation="28"/></filter>
- <filter id="shadow"><feGaussianBlur stdDeviation="16"/></filter>
- <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse"><path d="M36 0H0V36" fill="none" stroke="#a4d4b7" stroke-opacity=".09" stroke-width="1"/></pattern>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#071126"/><stop offset=".52" stop-color="#16143b"/><stop offset="1" stop-color="#082c42"/></linearGradient>
+ <linearGradient id="screen" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#122b50"/><stop offset="1" stop-color="#17143f"/></linearGradient>
+ <linearGradient id="cyan" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#37f4f4"/><stop offset="1" stop-color="#3689ff"/></linearGradient>
+ <linearGradient id="pink" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#ff79ca"/><stop offset="1" stop-color="#865dff"/></linearGradient>
+ <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#ffe18b"/><stop offset="1" stop-color="#ff8d78"/></linearGradient>
+ <radialGradient id="glow"><stop stop-color="#24dffb" stop-opacity=".55"/><stop offset="1" stop-color="#24dffb" stop-opacity="0"/></radialGradient>
+ <filter id="blur"><feGaussianBlur stdDeviation="24"/></filter>
+ <filter id="shadow"><feGaussianBlur stdDeviation="9"/></filter>
+ <pattern id="grid" width="34" height="34" patternUnits="userSpaceOnUse"><path d="M34 0H0V34" fill="none" stroke="#7ddcff" stroke-opacity=".09"/></pattern>
 </defs>
-<rect width="960" height="760" rx="34" fill="url(#bg)"/>
-<rect width="960" height="760" rx="34" fill="url(#grid)"/>
-<circle cx="200" cy="170" r="170" fill="#27bd8a" opacity=".16" filter="url(#soft)"/>
-<circle cx="770" cy="180" r="160" fill="#f1c77a" opacity=".11" filter="url(#soft)"/>
-<path d="M0 555H960" stroke="#73e0b2" stroke-opacity=".15"/>
-<!-- distant skyline -->
-<g fill="#1a3026" opacity=".8">
- <path d="M0 440h80V300h55v140h35V345h68v95h55V265h70v175h50V335h55v105h48V285h75v155h60V355h55v85h70V310h75v130h84v320H0z"/>
+<rect width="900" height="900" rx="42" fill="url(#bg)"/><rect width="900" height="900" rx="42" fill="url(#grid)"/>
+<circle cx="690" cy="300" r="260" fill="url(#glow)" filter="url(#blur)"/><circle cx="180" cy="690" r="190" fill="#a34cff" opacity=".16" filter="url(#blur)"/>
+<g fill="none" stroke-linecap="round">
+ <path d="M-30 250C170 90 270 150 400 90S700 30 940 150" stroke="#30e8f2" stroke-width="3" opacity=".6"/>
+ <path d="M-30 290C180 130 280 190 410 130S710 70 940 190" stroke="#a47cff" stroke-width="2" opacity=".45"/>
+ <path d="M-40 750C180 610 280 710 420 650S700 550 940 690" stroke="#ff75c8" stroke-width="3" opacity=".55"/>
+ <path d="M-30 790C190 650 290 750 430 690S710 590 940 730" stroke="#ffc96b" stroke-width="2" opacity=".4"/>
 </g>
-<g fill="#f1c77a" opacity=".48">
- <path d="M102 328h8v12h-8zm18 0h8v12h-8zm-18 24h8v12h-8zm18 0h8v12h-8zM290 295h9v12h-9zm20 0h9v12h-9zm-20 25h9v12h-9zm20 25h9v12h-9zM620 318h8v12h-8zm20 0h8v12h-8zm-20 24h8v12h-8zm20 24h8v12h-8zM820 342h8v12h-8zm18 0h8v12h-8z"/>
+<!-- orbiting nodes -->
+<g fill="#e9fbff"><circle cx="140" cy="180" r="4"/><circle cx="754" cy="132" r="3"/><circle cx="780" cy="610" r="4"/><circle cx="112" cy="540" r="3"/></g>
+<g fill="none" stroke="#49e9f5" opacity=".7"><circle cx="140" cy="180" r="14"/><circle cx="754" cy="132" r="11"/><circle cx="780" cy="610" r="15"/></g>
+<!-- rear floating code window -->
+<g transform="translate(82 210)">
+ <rect x="0" y="0" width="380" height="270" rx="22" fill="#050d20" stroke="#40dff4" stroke-opacity=".75" stroke-width="2"/>
+ <path d="M0 52H380" stroke="#40dff4" stroke-opacity=".35"/>
+ <circle cx="25" cy="26" r="6" fill="#ff78bd"/><circle cx="47" cy="26" r="6" fill="#ffd06f"/><circle cx="69" cy="26" r="6" fill="#4ce8d2"/>
+ <rect x="24" y="78" width="110" height="9" rx="4" fill="#5de8f0" opacity=".85"/>
+ <rect x="24" y="104" width="225" height="7" rx="3" fill="#a77bff" opacity=".75"/>
+ <rect x="48" y="128" width="190" height="7" rx="3" fill="#ff83c8" opacity=".75"/>
+ <rect x="48" y="152" width="260" height="7" rx="3" fill="#60c9ff" opacity=".7"/>
+ <rect x="24" y="176" width="150" height="7" rx="3" fill="#ffd27a" opacity=".8"/>
+ <rect x="48" y="200" width="230" height="7" rx="3" fill="#5de8f0" opacity=".55"/>
+ <rect x="24" y="224" width="190" height="7" rx="3" fill="#a77bff" opacity=".6"/>
 </g>
-<!-- floating interface cards -->
-<g transform="translate(58 105)">
- <rect width="222" height="146" rx="17" fill="#13251e" stroke="#73e0b2" stroke-opacity=".32"/>
- <circle cx="18" cy="19" r="4" fill="#f1c77a"/><circle cx="32" cy="19" r="4" fill="#73e0b2"/><circle cx="46" cy="19" r="4" fill="#668779"/>
- <text x="18" y="49" fill="#c8e4d2" font-family="monospace" font-size="10">model_metrics.py</text>
- <path d="M20 70h68m-68 17h112m-112 17h86m-86 17h134" stroke="#73e0b2" stroke-width="4" stroke-linecap="round" opacity=".8"/>
- <path d="M104 70h42m-16 17h54m-74 17h30" stroke="#f1c77a" stroke-width="4" stroke-linecap="round" opacity=".8"/>
+<!-- globe -->
+<g transform="translate(630 275)">
+ <circle r="145" fill="#2edcf5" opacity=".1" filter="url(#blur)"/>
+ <circle r="112" fill="#0c2548" stroke="#51edff" stroke-width="3"/>
+ <circle r="96" fill="none" stroke="#55cfff" stroke-opacity=".55" stroke-width="2"/>
+ <ellipse rx="112" ry="44" fill="none" stroke="#8c83ff" stroke-width="2"/>
+ <ellipse rx="112" ry="76" fill="none" stroke="#52dfff" stroke-opacity=".6" stroke-width="2"/>
+ <ellipse rx="48" ry="112" fill="none" stroke="#52dfff" stroke-opacity=".6" stroke-width="2"/>
+ <path d="M-105 0H105M0-108V108" stroke="#52dfff" stroke-opacity=".4"/>
+ <path d="M-78-55Q-15-94 38-62T80-15M-85 42Q-18 4 20 40T75 58" fill="none" stroke="#ff81d0" stroke-width="5" stroke-linecap="round" opacity=".8"/>
+ <circle cx="28" cy="-28" r="8" fill="#ffe18b"/><circle cx="-45" cy="30" r="6" fill="#5ef4e4"/>
 </g>
-<g transform="translate(700 105)">
- <rect width="202" height="146" rx="17" fill="#13251e" stroke="#f1c77a" stroke-opacity=".32"/>
- <text x="17" y="27" fill="#e9d4a6" font-family="monospace" font-size="10">LIVE DATA / 04</text>
- <path d="M22 113V78l30-20 27 22 28-35 31 19 25-26" fill="none" stroke="#73e0b2" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
- <path d="M22 121h150" stroke="#668779" stroke-opacity=".6"/>
- <g fill="#f1c77a"><circle cx="52" cy="58" r="4"/><circle cx="107" cy="45" r="4"/><circle cx="138" cy="64" r="4"/><circle cx="163" cy="38" r="4"/></g>
+<!-- foreground laptop -->
+<g transform="translate(250 520)">
+ <rect x="0" y="0" width="420" height="260" rx="24" fill="#0a1228" stroke="#8a80ff" stroke-width="3"/>
+ <rect x="18" y="18" width="384" height="224" rx="14" fill="url(#screen)"/>
+ <path d="M48 65H205" stroke="#42e9f3" stroke-width="9" stroke-linecap="round"/>
+ <path d="M48 95H320" stroke="#a17aff" stroke-width="8" stroke-linecap="round"/>
+ <path d="M75 126H280" stroke="#ff79c7" stroke-width="8" stroke-linecap="round"/>
+ <path d="M75 157H350" stroke="#54cfff" stroke-width="8" stroke-linecap="round"/>
+ <path d="M48 188H215" stroke="#ffd27b" stroke-width="8" stroke-linecap="round"/>
+ <path d="M-38 260H458L410 295H12Z" fill="#253d62" stroke="#6ce8fa" stroke-width="2"/>
+ <path d="M160 270H260" stroke="#a8bfff" stroke-width="5" stroke-linecap="round"/>
 </g>
-<!-- desk and ambient light -->
-<ellipse cx="480" cy="672" rx="350" ry="42" fill="#000" opacity=".42" filter="url(#shadow)"/>
-<path d="M75 626h810l-45 44H120z" fill="#233b30" stroke="#6b9b7e" stroke-opacity=".4"/>
-<path d="M110 670h745" stroke="url(#gold)" stroke-width="3" opacity=".85"/>
-<!-- developer body -->
-<path d="M275 760c9-119 30-207 81-267 39-47 91-70 156-70 77 0 142 31 181 94 37 60 50 147 56 243z" fill="url(#jacket)"/>
-<path d="M365 521c-31 45-57 91-75 145l82 31 83-137z" fill="#2a4b3a"/>
-<path d="M622 515c44 39 73 90 93 151l-75 34-85-124z" fill="#1d3529"/>
-<!-- neck and face -->
-<path d="M432 390h108v113c-29 38-77 40-108 0z" fill="url(#skin)"/>
-<path d="M385 300c0-91 50-151 126-151 79 0 131 61 131 151v72c0 86-60 141-132 141-70 0-125-58-125-141z" fill="url(#skin)"/>
-<!-- hair -->
-<path d="M380 330c-15-91 15-166 86-194 65-26 149-3 176 61 15 36 11 78 3 114-13-27-32-48-60-60-36-16-77-11-112 3-34 14-62 39-93 76z" fill="#101713"/>
-<path d="M384 296c7-78 46-122 101-135-31 26-41 51-40 80-20 10-41 29-61 55z" fill="#24372c"/>
-<!-- facial features, side-lit -->
-<path d="M427 359q22-16 43-1" stroke="#3b2924" stroke-width="6" fill="none" stroke-linecap="round"/>
-<path d="M525 358q22-15 42 1" stroke="#3b2924" stroke-width="6" fill="none" stroke-linecap="round"/>
-<ellipse cx="452" cy="370" rx="5" ry="7" fill="#18231d"/><ellipse cx="548" cy="370" rx="5" ry="7" fill="#18231d"/>
-<path d="M496 373l-10 39 17 4" fill="none" stroke="#8c5d4d" stroke-width="4" stroke-linecap="round"/>
-<path d="M463 438q34 21 67-1" fill="none" stroke="#74483e" stroke-width="4" stroke-linecap="round"/>
-<!-- earphones -->
-<path d="M390 335q-23 3-19 34 3 22 23 18M632 335q23 3 19 34-3 22-23 18" fill="none" stroke="#f1c77a" stroke-width="7" stroke-linecap="round"/>
-<!-- arms -->
-<path d="M340 547c-35 31-63 70-81 112l-47 24c-20 11-19 32-3 43 15 11 38 2 55-7l91-43 66-85z" fill="url(#jacket)"/>
-<path d="M613 548c36 26 69 64 93 107l47 22c21 10 23 31 8 43-14 12-37 5-55-3l-96-39-71-81z" fill="url(#jacket)"/>
-<!-- hands on keyboard -->
-<path d="M210 680c18-17 36-27 55-30l76-30 35 28-49 37-71 28c-21 8-40-11-46-33z" fill="url(#skin)"/>
-<path d="M750 677c-17-17-35-26-55-29l-76-29-34 28 49 36 70 27c21 8 40-11 46-33z" fill="url(#skin)"/>
-<!-- laptop -->
-<g transform="translate(285 476)">
- <path d="M48 0h290c13 0 23 10 23 23v168H25V23C25 10 35 0 48 0z" fill="#09120e" stroke="#73e0b2" stroke-width="4"/>
- <rect x="42" y="17" width="284" height="153" rx="7" fill="url(#screen)"/>
- <g font-family="monospace" font-size="11" font-weight="bold">
-  <text x="59" y="45" fill="#f1c77a">from project import build</text>
-  <text x="59" y="67" fill="#73e0b2">def create_impact():</text>
-  <text x="78" y="89" fill="#d7e9dd">learn()</text>
-  <text x="78" y="111" fill="#d7e9dd">experiment()</text>
-  <text x="78" y="133" fill="#d7e9dd">ship_with_care()</text>
- </g>
- <path d="M0 191h388l-31 21H30z" fill="#82998b" stroke="#c3d8ca" stroke-opacity=".45"/>
- <path d="M146 192h92l-9 10h-74z" fill="#314d3e"/>
- <path d="M24 188h338" stroke="#f1c77a" stroke-width="2" opacity=".8"/>
+<!-- floating feature chips -->
+<g font-family="Arial,sans-serif" font-weight="700">
+ <g transform="translate(52 575)"><rect width="150" height="62" rx="16" fill="#101c39" stroke="#ff79c7"/><circle cx="30" cy="31" r="12" fill="url(#pink)"/><text x="53" y="37" fill="#f3f5ff" font-size="16">AI / ML</text></g>
+ <g transform="translate(685 690)"><rect width="160" height="62" rx="16" fill="#101c39" stroke="#43e9f2"/><circle cx="30" cy="31" r="12" fill="url(#cyan)"/><text x="53" y="37" fill="#f3f5ff" font-size="16">DATA LAB</text></g>
+ <g transform="translate(620 95)"><rect width="190" height="58" rx="16" fill="#101c39" stroke="#ffc76a"/><circle cx="28" cy="29" r="11" fill="url(#gold)"/><text x="50" y="35" fill="#f3f5ff" font-size="15">BUILD / CREATE</text></g>
 </g>
-<!-- foreground code accent -->
-<g fill="#f1c77a" opacity=".9"><circle cx="96" cy="515" r="3"/><circle cx="866" cy="492" r="3"/><circle cx="834" cy="530" r="2"/></g>
-<g font-family="monospace" font-size="12" font-weight="bold" letter-spacing="2" fill="#b9d6c4"><text x="58" y="714">BUILD WITH PURPOSE</text><text x="730" y="714">AI · DATA · CODE</text></g>
-<path d="M0 746h960" stroke="url(#gold)" stroke-width="4" opacity=".8"/>
+<g fill="#fff" opacity=".85"><path d="M820 350l7 18 18 7-18 7-7 18-7-18-18-7 18-7z" fill="#ffd37c"/><path d="M100 390l5 13 13 5-13 5-5 13-5-13-13-5 13-5z" fill="#58eff5"/></g>
+<rect x="1.5" y="1.5" width="897" height="897" rx="41" fill="none" stroke="#7edfff" stroke-opacity=".25" stroke-width="3"/>
 </svg>
