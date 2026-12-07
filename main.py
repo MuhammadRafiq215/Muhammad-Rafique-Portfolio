@@ -62,6 +62,11 @@ def project_card(item):
     st.markdown(f'<div class="project"><div class="project-icon">{mark}</div><div class="type">{kind}</div><h3>{title}</h3><p>{description}</p><div class="tags">{tags}</div>{link}</div>', unsafe_allow_html=True)
 
 st.markdown('<div class="topbar"><div class="brand">MR<span>.</span> &nbsp; MUHAMMAD RAFIQUE</div><div class="navlinks"><a href="#about">ABOUT</a><a href="#projects">PROJECTS</a><a href="#skills">SKILLS</a><a href="#experience">EXPERIENCE</a><a href="#education">EDUCATION</a><a href="#contact">CONTACT</a></div></div>', unsafe_allow_html=True)
+nav_a, nav_b = st.columns([1, 1], gap="small")
+with nav_a:
+    st.page_link("pages/1_Project_Lab.py", label="✦ Explore Project Lab")
+with nav_b:
+    st.page_link("pages/2_GitHub_Showcase.py", label="⌘ GitHub Showcase")
 left, right = st.columns([1.5, 0.9], gap="large", vertical_alignment="center")
 with left:
     st.markdown(f'<div class="hero"><div class="eyebrow">A-LEVEL STUDENT &nbsp;·&nbsp; AI & DATA SCIENCE &nbsp;·&nbsp; DEVELOPER</div><h1>Curiosity into<br><span class="gradient">real-world code.</span></h1><div class="lead">I’m Muhammad Rafique — an A-Level student exploring Artificial Intelligence, Data Science and software engineering. I learn by building practical projects, experimenting with data and turning ideas into useful digital products.</div><div class="pills"><span class="pill">Mathematics</span><span class="pill">Computer Science</span><span class="pill">Python</span><span class="pill">AI & Machine Learning</span><span class="pill">Data Analysis</span></div><a class="btn primary" href="#projects">Explore selected work ↗</a><a class="btn" href="{GITHUB}" target="_blank" rel="noopener">GitHub ↗</a><a class="btn" href="{LINKEDIN}" target="_blank" rel="noopener">LinkedIn ↗</a><p style="font-size:11px;margin-top:15px">Learn deliberately. Build thoughtfully. Keep improving.</p></div>', unsafe_allow_html=True)
