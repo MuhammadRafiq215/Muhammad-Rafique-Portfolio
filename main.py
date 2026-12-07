@@ -84,7 +84,7 @@ with left:
 with right:
     if ART.exists():
         art_data = base64.b64encode(ART.read_bytes()).decode("utf-8")
-        st.markdown(f'<div class="photo"><img src="data:image/svg+xml;base64,{art_data}" alt="Illustration of a young developer coding at a laptop in a futuristic workspace"></div>', unsafe_allow_html=True)
+        st.markdown(f'<div class="photo"><img src="data:image/svg+xml;base64,{art_data}" alt="Colourful futuristic AI developer workspace with glowing code screens and a digital globe"></div>', unsafe_allow_html=True)
     else:
         st.markdown('<div class="photo"><div class="project-icon">MR.</div></div>', unsafe_allow_html=True)
 
