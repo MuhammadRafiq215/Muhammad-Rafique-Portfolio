@@ -7,19 +7,21 @@ st.set_page_config(page_title="Project Lab | Muhammad Rafique", page_icon="✦",
 st.markdown("""
 <style>
 @import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@600;700;800&display=swap');
-.stApp{background:radial-gradient(ellipse at 88% 4%,rgba(182,227,106,.22),transparent 27%),#f4f3ee;color:#14231f;font-family:'DM Sans',sans-serif}
-.block-container{max-width:1100px;padding-top:1.5rem;padding-bottom:3rem}
-h1,h2,h3{font-family:'Manrope',sans-serif;color:#14231f}
-[data-testid="stSidebar"]{background:linear-gradient(180deg,#10231e,#18372e);border-right:1px solid rgba(255,255,255,.12)}
-[data-testid="stSidebar"] a{color:#e3f0e8!important;text-decoration:none!important;font-weight:700}
-p{color:#65736d;line-height:1.75}
-.kicker{color:#087f68;font-size:10px;font-weight:800;letter-spacing:.2em;text-transform:uppercase}
-.panel{padding:22px;border:1px solid #dce3dc;border-radius:19px;background:#fffefa;margin:10px 0;box-shadow:0 12px 35px rgba(25,45,35,.045)}
-.flow{display:flex;gap:8px;align-items:center;justify-content:center;flex-wrap:wrap;padding:20px;border:1px solid #dce3dc;border-radius:16px;background:#fffefa}
-.flow span{padding:10px 13px;border:1px solid #d7e5d9;border-radius:9px;background:#e9f2eb;color:#24483b;font-size:11px;font-weight:700}
-.flow b{color:#b65e42}
-a{color:#b65e42}
-div[data-testid="stSelectbox"]>div>div{background:#fffefa;color:#14231f}
+.stApp{background:radial-gradient(ellipse at 82% 0%,rgba(100,71,218,.23),transparent 32%),radial-gradient(ellipse at 4% 35%,rgba(0,191,221,.12),transparent 27%),#070b18;color:#f3f6ff;font-family:'DM Sans',sans-serif}
+.block-container{max-width:1180px;padding-top:1.5rem;padding-bottom:3rem}
+h1,h2,h3{font-family:'Manrope',sans-serif;color:#f3f6ff;letter-spacing:-.04em}
+p{color:#aab6d0;line-height:1.78}
+[data-testid="stSidebar"]{background:linear-gradient(180deg,#080d1d,#10162b 55%,#17132e);border-right:1px solid rgba(130,163,240,.2)}
+[data-testid="stSidebar"] a{color:#e6efff!important;text-decoration:none!important;font-weight:700}
+[data-testid="stSidebar"] a:hover{color:#36e4f5!important}
+[data-testid="stSidebar"] [data-testid="stPageLink"] a{border:1px solid rgba(117,160,241,.2);border-radius:11px;padding:9px 12px;background:rgba(255,255,255,.045)}
+.kicker{color:#36e4f5;font-size:10px;font-weight:800;letter-spacing:.2em;text-transform:uppercase}
+.panel{padding:22px;border:1px solid rgba(148,169,221,.2);border-radius:19px;background:linear-gradient(145deg,rgba(21,31,57,.96),rgba(12,19,38,.96));margin:10px 0;box-shadow:0 12px 35px rgba(0,0,0,.15)}
+.flow{display:flex;gap:8px;align-items:center;justify-content:center;flex-wrap:wrap;padding:20px;border:1px solid rgba(148,169,221,.2);border-radius:16px;background:#0c1529}
+.flow span{padding:10px 13px;border:1px solid rgba(54,228,245,.25);border-radius:9px;background:rgba(54,228,245,.1);color:#dcf8ff;font-size:11px;font-weight:700}.flow b{color:#ff70bd}
+a{color:#ffc76a}
+div[data-testid="stSelectbox"]>div>div{background:#111d36;color:#f3f6ff;border-color:rgba(120,170,245,.3)}
+[data-testid="stButton"] button{background:linear-gradient(105deg,#08bfd5,#7165ff 58%,#d35cba);color:white;border:0;border-radius:11px;font-weight:800}
 </style>
 """, unsafe_allow_html=True)
 
