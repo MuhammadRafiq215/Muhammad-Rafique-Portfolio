@@ -50,10 +50,10 @@ div[data-testid="stExpander"]{border:1px solid var(--line);border-radius:14px;ba
 """
 st.markdown(f"<style>{CSS}</style>", unsafe_allow_html=True)
 with st.sidebar:
-    st.markdown('<div style="font:800 21px Manrope;color:#f3f6ef;letter-spacing:-.05em">MR<span style="color:#73e0b2">.</span></div><div style="font-size:9px;letter-spacing:.2em;color:#9db6a5;font-weight:800;margin:2px 0 18px">PORTFOLIO / 2026</div>',unsafe_allow_html=True)
-    st.markdown('<div style="padding:14px;border:1px solid rgba(179,220,198,.15);border-radius:15px;background:rgba(255,255,255,.035);margin-bottom:18px"><div style="font-weight:800;color:#f3f6ef">Muhammad Rafique</div><div style="font-size:11px;color:#aab9ae;margin-top:5px">A-Level Student · AI & Data Science</div><div style="font-size:10px;color:#73e0b2;margin-top:9px">● Building and learning</div></div>',unsafe_allow_html=True)
+    st.markdown('<div style="font:800 21px Manrope;color:#f3f6ef;letter-spacing:-.05em">MR<span style="color:#36e4f5">.</span></div><div style="font-size:9px;letter-spacing:.2em;color:#9eb5d7;font-weight:800;margin:2px 0 18px">PORTFOLIO / 2026</div>',unsafe_allow_html=True)
+    st.markdown('<div style="padding:14px;border:1px solid rgba(179,220,198,.15);border-radius:15px;background:rgba(255,255,255,.035);margin-bottom:18px"><div style="font-weight:800;color:#f3f6ef">Muhammad Rafique</div><div style="font-size:11px;color:#aebbd4;margin-top:5px">A-Level Student · AI & Data Science</div><div style="font-size:10px;color:#70f0bd;margin-top:9px">● Building and learning</div></div>',unsafe_allow_html=True)
     st.markdown("**NAVIGATION**")
-    for label,anchor in [("⌂  Overview","#top"),("✧  About","#about"),("▦  Projects","#projects"),("⌘  Skills","#skills"),("◷  Experience","#experience"),("▤  Education","#education"),("✉  Contact","#contact")]:
+    for label,anchor in [("⌂  Overview","#top"),("✧  About","#about"),("▦  Projects","#projects"),("⌘  Skills","#skills"),("◷  Experience","#experience"),("▤  Education","#education"),("✧  Now","#now"),("✉  Contact","#contact")]:
         st.markdown(f'<a href="{anchor}" style="display:block;padding:9px 10px;margin:4px 0;border-radius:9px;background:rgba(255,255,255,.025);font-size:12px">{label}</a>',unsafe_allow_html=True)
     st.markdown("---")
     st.markdown("**EXPLORE MORE**")
@@ -114,12 +114,19 @@ projects=[
 ("Iris Flower Classification","ML · Classification","A foundational classification project using flower measurements to explore supervised learning and model evaluation.",["Python","Pandas","Scikit-learn"],None,"IRIS"),
 ("Car Classification & Gold Dataset Analysis","Data analysis · ML","Learning projects exploring structured datasets, classification workflows and practical data analysis techniques.",["Python","Pandas","Visualization","ML"],None,"DS"),
 ]
-filter_options=["All projects","Live applications","AI & machine learning","Data & backend"]
-selected_filter=st.selectbox("Explore by focus",filter_options)
+filter_col,search_col=st.columns([.8,1.2],gap="medium")
+with filter_col:
+    selected_filter=st.selectbox("Filter projects",["All projects","Live applications","AI & machine learning","Data & backend"])
+with search_col:
+    search_query=st.text_input("Search the project library",placeholder="Try Python, AI, API, education...")
 if selected_filter=="Live applications": visible=[p for p in projects if p[4]]
 elif selected_filter=="AI & machine learning": visible=[p for p in projects if any(k in p[1].lower() for k in ("ai","machine","ml")) or p[5] in ("ML","AI","IRIS")]
 elif selected_filter=="Data & backend": visible=[p for p in projects if any(k in p[1].lower() for k in ("data","backend")) or p[5] in ("DATA","API","DS")]
 else: visible=projects
+if search_query.strip():
+    term=search_query.strip().lower()
+    visible=[p for p in visible if term in " ".join([p[0],p[1],p[2]," ".join(p[3])]).lower()]
+st.caption(f"Showing {len(visible)} of {len(projects)} selected projects")
 for start in range(0,len(visible),2):
     c1,c2=st.columns(2,gap="large")
     for col,item in zip((c1,c2),visible[start:start+2]):
