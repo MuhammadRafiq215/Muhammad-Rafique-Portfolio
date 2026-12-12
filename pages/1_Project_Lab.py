@@ -60,6 +60,25 @@ p,.section-desc,.lead{color:#353c4c!important}
 @media(max-width:760px){.block-container{padding-left:1rem!important;padding-right:1rem!important}.hero h1{letter-spacing:-.07em}.section-title{font-size:clamp(2rem,9vw,3rem)!important}p{line-height:1.72}}
 @media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
 
+
+/* Shared editorial portfolio theme */
+.stApp{background:linear-gradient(135deg,#f5eee5 0%,#f7e7dc 46%,#e8eaff 100%)!important;color:#171923!important}
+.block-container{max-width:1320px;padding:1rem 2rem 4rem}
+[data-testid="stSidebar"]{background:linear-gradient(160deg,#171d35,#25284b 62%,#402b50)!important;border-right:1px solid #4c5477!important}
+[data-testid="stSidebar"] [data-testid="stMarkdownContainer"] p{color:#d2d8e8!important}
+[data-testid="stSidebar"] a{color:#f9f5ed!important}
+[data-testid="stSidebar"] a:hover{color:#d7ef65!important}
+[data-testid="stSidebar"] [data-testid="stPageLink"] a{background:#2c3657!important;border:1px solid #596487!important;border-radius:11px;padding:10px 12px}
+h1,h2,h3{font-family:'Space Grotesk',sans-serif!important;color:#171923!important;letter-spacing:-.055em}
+p{color:#454b5a!important;line-height:1.75}
+.kicker,.section-kicker{color:#b33828!important}
+.panel,.flow,.card{background:linear-gradient(145deg,#fff8eb,#ffe9df 58%,#eeeaff)!important;border:1px solid #dfd2c4!important;border-radius:19px!important;box-shadow:0 8px 25px #2e28300b}
+[data-testid="stButton"] button,[data-testid="stLinkButton"] a{background:#f04e2e!important;color:white!important;border:0!important;border-radius:10px!important;font-weight:800!important}
+[data-testid="stSelectbox"]>div>div,[data-testid="stTextInput"] input{background:#fff8ec!important;color:#22283a!important;border-color:#cfc0b1!important}
+[data-testid="stSidebarNav"]{display:none!important}
+@media(max-width:760px){.block-container{padding:1rem 1rem 3rem!important}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important}}
+
 </style>
 """, unsafe_allow_html=True)
 
