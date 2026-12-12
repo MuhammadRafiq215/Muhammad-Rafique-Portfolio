@@ -203,7 +203,41 @@ with tab1:
     st.markdown(f'<div class="card blue"><h3>{selected}</h3><p>This is a live application preview. You can interact with the embedded app if the hosting site permits framing. For the complete experience, open the application in a new tab.</p><a href="{LIVE[selected]}" target="_blank">OPEN FULL APPLICATION ↗</a></div>',unsafe_allow_html=True)
     components.iframe(LIVE[selected],height=640,scrolling=True)
 with tab2:
-    st.markdown('<div class="card dark"><div class="kicker" style="color:#d7ef65">A NOTE ON PROJECT VIDEOS</div><h3>Real demos. Real work. No filler.</h3><p>I’m keeping this showcase focused on genuine project walkthroughs. The portfolio repository does not currently contain verified personal demo-video links, so this space uses interactive live previews rather than unrelated stock videos. When project recordings are added, this section can become a curated video reel.</p><p>For now, choose a project in the live preview tab, explore its interface and open the full deployment.</p></div>',unsafe_allow_html=True)
+    st.markdown('<div class="card dark"><div class="kicker" style="color:#d7ef65">RAF I Q U E E / MOTION STUDIES · 12 DEC 2026</div><h3>Projects, in motion.</h3><p>An original animated preview layer for selected builds. These are conceptual motion graphics, not fabricated screen recordings. Explore the live applications in the preview tab.</p></div>',unsafe_allow_html=True)
+    reel_projects = {
+        "EduBridge AI": ("AI × EDUCATION", "A smarter space to learn.", "An AI-powered education platform built around subject-focused learning assistance and educational tools.", "#ff6748", "#8b72ff", LIVE["EduBridge AI"], "learning"),
+        "Thor-Dataflow": ("DATA × WORKFLOWS", "From raw data to insight.", "A data workflow application for uploading datasets, performing analysis and presenting useful outputs.", "#5278ff", "#27c9b2", LIVE["Thor-Dataflow"], "data"),
+        "Student Management System": ("SCHOOL × MANAGEMENT", "Bringing school workflows together.", "A student management application designed to organise student information and support academic administration workflows.", "#22a994", "#6682ff", LIVE["Student Management System"], "school"),
+    }
+    spotlight_name = st.selectbox("CHOOSE A CINEMATIC SPOTLIGHT", list(reel_projects), key="cinematic_spotlight")
+    eyebrow, tagline, copy, accent, accent2, project_url, kind = reel_projects[spotlight_name]
+    if kind == "learning":
+        visual = '<div class="tiles"><span>MATH</span><span>PHYSICS</span><span>CHEM</span><span>CS</span></div>'
+    elif kind == "school":
+        visual = '<div class="people"><i></i><i></i><i></i><i></i></div><div class="lines"><i></i><i></i><i></i></div>'
+    else:
+        visual = '<div class="bars"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>'
+    reel_html = f"""
+    <html><head><meta name="viewport" content="width=device-width,initial-scale=1"><style>
+    *{{box-sizing:border-box}}body{{margin:0;background:transparent;font-family:Arial,sans-serif;color:#fff}}
+    .stage{{position:relative;overflow:hidden;min-height:385px;padding:30px;border-radius:23px;background:radial-gradient(circle at 85% 15%,{accent}66,transparent 34%),linear-gradient(135deg,#11172d,#29294e 65%,#171d35);border:1px solid #ffffff22}}
+    .stage:before{{content:"";position:absolute;inset:0;background-image:linear-gradient(#ffffff0b 1px,transparent 1px),linear-gradient(90deg,#ffffff0b 1px,transparent 1px);background-size:36px 36px}}
+    .orbit{{position:absolute;width:235px;height:235px;right:5%;top:-45px;border:1px solid {accent}88;border-radius:50%;animation:spin 20s linear infinite}}.orbit:before,.orbit:after{{content:"";position:absolute;inset:25px;border:1px solid #ffffff25;border-radius:50%}}.orbit:after{{inset:60px}}
+    .top,.body,.mock,.chips{{position:relative;z-index:1}}.top{{display:flex;justify-content:space-between;font:700 10px monospace;letter-spacing:1.5px;color:#c7cde0}}
+    .eyebrow{{margin-top:38px;color:{accent};font:700 11px monospace;letter-spacing:2px}}h1{{font-size:clamp(32px,6vw,55px);line-height:1.05;letter-spacing:-2px;margin:12px 0;color:#fff}}.tag{{font-size:18px;color:#d8dced;margin:0 0 22px}}
+    .mock{{height:145px;padding:12px;border-radius:17px;background:#f5f1e9;box-shadow:0 18px 55px #0005;animation:lift 5s ease-in-out infinite}}.screen{{height:100%;padding:18px;border-radius:11px;background:#1c2745;overflow:hidden}}.label{{font:700 10px monospace;color:#b9c6df;letter-spacing:1px}}
+    .tiles{{display:flex;gap:9px;margin-top:18px}}.tiles span{{flex:1;padding:18px 4px;text-align:center;border-radius:9px;background:{accent}bb;font:700 10px monospace;animation:pulse 3s ease-in-out infinite}}.tiles span:nth-child(even){{animation-delay:.5s}}
+    .bars{{display:flex;align-items:end;gap:12px;height:82px;margin-top:12px}}.bars i{{width:8%;height:var(--h);border-radius:7px 7px 2px 2px;background:{accent};animation:grow 2.4s ease-in-out infinite alternate}}.bars i:nth-child(1){{--h:35%}}.bars i:nth-child(2){{--h:68%;animation-delay:.2s}}.bars i:nth-child(3){{--h:48%;animation-delay:.4s}}.bars i:nth-child(4){{--h:86%;animation-delay:.6s}}.bars i:nth-child(5){{--h:60%;animation-delay:.8s}}.bars i:nth-child(6){{--h:95%;animation-delay:1s}}.bars i:nth-child(7){{--h:72%;animation-delay:1.2s}}.bars i:nth-child(8){{--h:88%;animation-delay:1.4s}}
+    .people{{display:flex;gap:14px;margin-top:14px}}.people i{{width:18%;height:62px;border-radius:10px;background:linear-gradient(180deg,{accent},#ffffff22);border:1px solid #ffffff35;animation:pulse 3s infinite}}.lines{{display:flex;gap:10px;margin-top:10px}}.lines i{{width:18%;height:5px;background:#dbe2f1;border-radius:8px;opacity:.65}}
+    .chips{{display:flex;gap:9px;flex-wrap:wrap;margin-top:18px}}.chips span{{padding:7px 11px;border:1px solid {accent}aa;border-radius:30px;background:#ffffff0b;font:700 9px monospace;color:#f3f4f8}}
+    @keyframes spin{{to{{transform:rotate(360deg)}}}}@keyframes lift{{50%{{transform:translateY(-5px)}}}}@keyframes pulse{{50%{{filter:brightness(1.5);transform:translateY(-3px)}}}}@keyframes grow{{to{{transform:scaleY(.65);transform-origin:bottom}}}}
+    @media(prefers-reduced-motion:reduce){{*,*:before,*:after{{animation:none!important}}}}
+    </style></head><body><div class="stage"><div class="orbit"></div><div class="top"><span>MR. / MUHAMMAD RAFIQUE</span><span>SELECTED WORK · 2026</span></div><div class="body"><div class="eyebrow">{eyebrow}</div><h1>{spotlight_name}</h1><p class="tag">{tagline}</p></div><div class="mock"><div class="screen"><div class="label">CONCEPTUAL INTERFACE MOTION STUDY</div>{visual}</div></div><div class="chips"><span>DESIGNED WITH INTENTION</span><span>BUILT WITH CURIOSITY</span><span>REAL PROJECT · LIVE LINK</span></div></div></body></html>
+    """
+    components.html(reel_html, height=425, scrolling=False)
+    st.markdown(f'<div class="card"><h3>{tagline}</h3><p>{copy}</p></div>', unsafe_allow_html=True)
+    st.link_button("OPEN LIVE PROJECT ↗", project_url)
+    st.caption("Visual integrity: this is an original animated concept preview, not a screen recording of the deployed application.")
     st.link_button("Browse project repositories",GITHUB+"?tab=repositories")
 
 st.markdown('<div id="skills"></div>',unsafe_allow_html=True)
