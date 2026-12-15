@@ -22,11 +22,24 @@ div[data-testid="stSelectbox"]>div>div{background:#fff;color:#171923}
 @media(max-width:700px){.block-container{padding:1rem .8rem 3rem}.story{padding:21px}}
 </style>
 """,unsafe_allow_html=True)
+
+with st.sidebar:
+ st.markdown("### MR. / MUHAMMAD RAFIQUE")
+ st.caption("AI · DATA · SOFTWARE")
+ st.page_link("main.py",label="⌂  Main portfolio")
+ st.page_link("pages/1_Project_Lab.py",label="✳  Project Lab")
+ st.page_link("pages/2_GitHub_Showcase.py",label="⌘  GitHub Showcase")
+ st.page_link("pages/3_AI_Data_Science_Gallery.py",label="✦  AI & Data Science Gallery")
+ st.page_link("pages/4_Project_Stories.py",label="▣  Project Stories")
+ st.divider()
+ st.markdown("[GitHub ↗](https://github.com/MuhammadRafiq215) · [LinkedIn ↗](https://www.linkedin.com/in/muhammad-rafique-ai)")
+ st.markdown("[Email ↗](mailto:muhammadrafiqcoder@gmail.com)")
+
 st.markdown('<div class="kicker">MUHAMMAD RAFIQUE / SELECTED PROJECT STORIES</div><h1>From idea to implementation.</h1><p style="max-width:760px">A closer look at the thinking behind selected applications and technical studies. Each story separates the problem space, intended workflow and evidence available today.</p>',unsafe_allow_html=True)
 
 stories={
 "EduBridge AI":{
- "category":"AI × EDUCATION","title":"A more connected learning experience.","summary":"EduBridge AI is an education-focused application built around subject-specific learning spaces and AI-assisted study experiences.","problem":"The project explores a subject-centred learning experience alongside transparent educational data-science research. Its README documents a curated offline library and a public-dataset modelling workflow.","approach":["Organise the student-facing experience around subject workspaces.","Use a curated offline knowledge library and retrieval-based support for supported topics.","Present public-dataset experiments and model comparisons with documented limitations."],"stack":["Python 3.12+","Streamlit","Supabase","scikit-learn"],"live":"https://educationbridge-ai.streamlit.app/","repo":"https://github.com/MuhammadRafiq215/EduBridge-AI","color":"#ff7657","evidence":"The source README documents 721 knowledge cards and 1,519 labelled training examples across 14 categories in version 3.2.0. EduBridge is a research and learning prototype, not a student diagnosis, grading, admissions, ranking or intervention system."},
+ "category":"AI × EDUCATION","title":"A more connected learning experience.","summary":"EduBridge AI is an education-focused research and learning prototype combining subject workspaces, curated learning resources and transparent machine-learning research.","problem":"The project explores a subject-centred learning experience alongside transparent educational data-science research. Its README documents a curated offline library and a public-dataset modelling workflow.","approach":["Organise the student-facing experience around subject workspaces.","Use a curated offline knowledge library and retrieval-based support for supported topics.","Present public-dataset experiments and model comparisons with documented limitations."],"stack":["Python 3.12+","Streamlit","Supabase","scikit-learn"],"live":"https://educationbridge-ai.streamlit.app/","repo":"https://github.com/MuhammadRafiq215/EduBridge-AI","color":"#ff7657","evidence":"The source README documents 721 knowledge cards and 1,519 labelled training examples across 14 categories in version 3.2.0. EduBridge is a research and learning prototype, not a student diagnosis, grading, admissions, ranking or intervention system."},
 "Thor-Dataflow":{
  "category":"DATA × WORKFLOWS","title":"A practical path from CSV to insight.","summary":"Thor-Dataflow is a data workflow application focused on uploading datasets, exploring data and producing useful analytical outputs.","problem":"Working with a dataset can involve several disconnected steps. This project explores a more approachable workflow for moving from input data to reviewable analysis.","approach":["Provide a clear entry point for a CSV dataset.","Support data exploration and analytical processing.","Present outputs in a way that is easier to review."],"stack":["Python","CSV processing","Data analysis","Reporting"],"live":"https://muhammadrafique.pythonanywhere.com/","repo":"https://github.com/MuhammadRafiq215/Thor-Dataflow","color":"#7b91ff","evidence":"Live application and source repository links are available. Specific processing benchmarks are not asserted here."},
 "Northstar Student Management":{
