@@ -261,7 +261,7 @@ with case_left:
 with case_right:
     st.link_button("VIEW SOURCE / GITHUB REPOSITORIES ↗",case["repo"],use_container_width=True)
 
-section("03 / INTERACTIVE SHOWCASE","Explore the work, not just the screenshots.","Open a live application inside this page where embedding is supported, or launch it in a separate tab for the full experience.")
+section("04 / INTERACTIVE SHOWCASE","Explore the work, not just the screenshots.","Open a live application inside this page where embedding is supported, or launch it in a separate tab for the full experience.")
 tab1,tab2 = st.tabs(["✳  LIVE PRODUCT PREVIEW","▣  PROJECT WALKTHROUGH"])
 with tab1:
     selected = st.selectbox("CHOOSE A LIVE BUILD",list(LIVE.keys()),key="preview_project")
@@ -306,7 +306,7 @@ with tab2:
     st.link_button("Browse project repositories",GITHUB+"?tab=repositories")
 
 st.markdown('<div id="skills"></div>',unsafe_allow_html=True)
-section("04 / TECHNICAL TOOLKIT","A toolkit in progress.","Tools and concepts I have explored through study, coursework and project development.")
+section("05 / TECHNICAL TOOLKIT","A toolkit in progress.","Tools and concepts I have explored through study, coursework and project development.")
 skills = [
     ("Programming","Python · OOP · problem solving","#ed4d2e"),
     ("Data & analytics","Pandas · NumPy · data cleaning · EDA","#304be8"),
@@ -321,7 +321,7 @@ for col,(name,desc,accent) in zip(cols,skills):
         st.markdown(f'<div class="skill" style="--accent:{accent}"><h3>{name}</h3><p>{desc}</p></div>',unsafe_allow_html=True)
 
 st.markdown('<div id="journey"></div>',unsafe_allow_html=True)
-section("05 / EXPERIENCE & COMMUNITY","Learning beyond the classroom.","Practical exposure, volunteering and structured technical learning that complement my academic studies.")
+section("06 / EXPERIENCE & COMMUNITY","Learning beyond the classroom.","Practical exposure, volunteering and structured technical learning that complement my academic studies.")
 e1,e2=st.columns(2,gap="large")
 with e1:
     st.markdown('<div class="card"><h3>Experience</h3><div class="timeline"><div class="event" style="--accent:#ed4d2e"><strong>Data Science Internship</strong><span>Four-month internship</span><p>Worked on data-science tasks involving the analysis of differences in student grades.</p></div><div class="event" style="--accent:#304be8"><strong>Independent project development</strong><span>Ongoing</span><p>Building and refining Python applications, data workflows and machine-learning projects.</p></div></div></div>',unsafe_allow_html=True)
@@ -329,7 +329,7 @@ with e2:
     st.markdown('<div class="card blue"><h3>Community & structured learning</h3><div class="timeline"><div class="event" style="--accent:#138f83"><strong>Alkhidmat Digital Volunteering</strong><span>Digital ambassador activities</span><p>Participating in digital awareness and online volunteering activities.</p></div><div class="event" style="--accent:#b77b16"><strong>Saylani Mass IT Training — AI & Data Science</strong><span>Structured learning programme</span><p>Developed learning experience across AI and data science topics, including working with datasets and practical exercises.</p></div></div></div>',unsafe_allow_html=True)
 
 st.markdown('<div id="education"></div>',unsafe_allow_html=True)
-section("06 / EDUCATION","Foundations for what’s next.","My academic focus combines mathematical reasoning, physical principles and computational thinking.")
+section("07 / EDUCATION","Foundations for what’s next.","My academic focus combines mathematical reasoning, physical principles and computational thinking.")
 x,y=st.columns(2,gap="large")
 with x:
     st.markdown('<div class="card"><div class="kicker">CAMBRIDGE INTERNATIONAL</div><h3>A Level studies</h3><p>Mathematics · Physics · Computer Science</p></div>',unsafe_allow_html=True)
@@ -338,7 +338,7 @@ with y:
 st.markdown('<div style="height:12px"></div>',unsafe_allow_html=True)
 st.markdown('<div class="card green"><h3>Additional technical learning</h3><p>Saylani Mass IT Training — AI & Data Science learning programme, including dataset-based exercises and practical study.</p></div>',unsafe_allow_html=True)
 
-section("07 / WHAT'S NEXT","Building towards deeper capability.","The interests connecting my studies, experiments and next projects.")
+section("08 / WHAT'S NEXT","Building towards deeper capability.","The interests connecting my studies, experiments and next projects.")
 n1,n2,n3=st.columns(3,gap="medium")
 for col,title,desc,style in [
     (n1,"AI & intelligent learning","Exploring useful AI experiences, educational tools and responsible product design",""),
@@ -349,6 +349,6 @@ for col,title,desc,style in [
         st.markdown(f'<div class="card {style}"><h3>{title}</h3><p>{desc}</p></div>',unsafe_allow_html=True)
 
 st.markdown('<div id="contact"></div>',unsafe_allow_html=True)
-section("08 / CONTACT","Good ideas deserve to be built.","For collaboration, project discussions, learning opportunities or professional networking.")
+section("09 / CONTACT","Good ideas deserve to be built.","For collaboration, project discussions, learning opportunities or professional networking.")
 st.markdown(f'<div class="contact"><div class="eyebrow" style="color:#d7ef65">MUHAMMAD RAFIQUE · RAFIQUEE</div><h2>Let’s make something useful.</h2><p>Explore my work, follow my learning journey or reach out through my professional profiles.</p><a class="action primary" href="{LINKEDIN}" target="_blank">CONNECT ON LINKEDIN ↗</a><a class="action" href="{GITHUB}" target="_blank">EXPLORE GITHUB ↗</a><a class="action" href="{EMAIL}">SEND AN EMAIL ↗</a></div>',unsafe_allow_html=True)
 st.markdown('<div class="footer">© 2026 MUHAMMAD RAFIQUE · PORTFOLIO EDITION 2026 · DESIGNED WITH CURIOSITY.</div>',unsafe_allow_html=True)
