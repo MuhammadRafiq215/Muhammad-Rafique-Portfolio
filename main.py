@@ -174,7 +174,7 @@ with b:
 st.markdown('<div id="work"></div>',unsafe_allow_html=True)
 section("02 / SELECTED WORK","Projects with a purpose.","A selection of live applications, data workflows and machine-learning experiments. Use the filters to find a project that interests you.")
 projects = [
-    ("EduBridge AI","AI · EDTECH · LIVE","An AI-powered education platform built around subject-focused learning assistance and educational tools.",["Python","Streamlit","Supabase","AI"],LIVE["EduBridge AI"],"EDU"),
+    ("EduBridge AI","AI · EDTECH · LIVE","An education-focused research and learning prototype with subject workspaces, curated learning resources and transparent educational data-science experiments.",["Python","Streamlit","Supabase","AI"],LIVE["EduBridge AI"],"EDU"),
     ("Thor-Dataflow","DATA WORKFLOWS · LIVE","A data workflow application for uploading datasets, performing analysis and presenting useful outputs.",["Python","Data processing","Analytics"],LIVE["Thor-Dataflow"],"DATA"),
     ("Student Management System","APPLICATION · LIVE","A student management application designed to organise student information and support academic administration workflows.",["Python","Flask","SQLAlchemy"],LIVE["Student Management System"],"SMS"),
     ("FastAPI CSV Data Pipeline","BACKEND · DATA","An API-based CSV processing project tested with a dataset containing 38,964 rows and 22 columns.",["Python","FastAPI","Pandas","REST API"],None,"API"),
@@ -212,9 +212,9 @@ case_studies = {
     "EduBridge AI": {
         "label":"AI × EDUCATION",
         "headline":"Make learning feel more connected.",
-        "summary":"An education-focused application designed around subject-specific learning spaces and AI-assisted study experiences.",
-        "focus":"Organising learning support into clear subject workspaces and practical student-facing tools.",
-        "stack":["Python","Streamlit","Supabase","AI application concepts"],
+        "summary":"An education-focused research and learning prototype combining subject workspaces, curated learning resources and documented machine-learning research.",
+        "focus":"Combining student-facing subject workspaces, a curated offline knowledge library and transparent public-dataset research.",
+        "stack":["Python","Streamlit","Supabase","scikit-learn"],
         "live":LIVE["EduBridge AI"],
         "repo":"https://github.com/MuhammadRafiq215/EduBridge-AI",
         "accent":"#ff7657"
@@ -351,4 +351,4 @@ for col,title,desc,style in [
 st.markdown('<div id="contact"></div>',unsafe_allow_html=True)
 section("08 / CONTACT","Good ideas deserve to be built.","For collaboration, project discussions, learning opportunities or professional networking.")
 st.markdown(f'<div class="contact"><div class="eyebrow" style="color:#d7ef65">MUHAMMAD RAFIQUE · RAFIQUEE</div><h2>Let’s make something useful.</h2><p>Explore my work, follow my learning journey or reach out through my professional profiles.</p><a class="action primary" href="{LINKEDIN}" target="_blank">CONNECT ON LINKEDIN ↗</a><a class="action" href="{GITHUB}" target="_blank">EXPLORE GITHUB ↗</a><a class="action" href="{EMAIL}">SEND AN EMAIL ↗</a></div>',unsafe_allow_html=True)
-st.markdown('<div class="footer">© 2026 MUHAMMAD RAFIQUE · LAST PORTFOLIO UPDATE: 15 DEC 2026 · DESIGNED WITH CURIOSITY.</div>',unsafe_allow_html=True)
+st.markdown('<div class="footer">© 2026 MUHAMMAD RAFIQUE · PORTFOLIO EDITION 2026 · DESIGNED WITH CURIOSITY.</div>',unsafe_allow_html=True)
