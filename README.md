@@ -22,9 +22,9 @@ A cinematic, interactive Streamlit portfolio for **Muhammad Rafique (Rafiquee)**
 
 
 ## Latest portfolio update — 15 December 2026
-The portfolio now includes two additional Streamlit pages: an AI & Data Science Gallery and a Project Stories experience. The gallery supports category filtering, keyword search, project notes and available live links. Project Stories presents selected project context, implementation direction, workflow summaries and live embeds where available.
+The portfolio now includes a dedicated AI & Data Science Gallery and a Project Stories experience. The gallery supports discipline filters, keyword search, project notes and available live links. Project Stories presents project context, implementation direction, workflow summaries, evidence notes and live embeds where available. Navigation is consistent across the portfolio pages.
 
-The existing homepage also links to both new experiences through its sidebar navigation. Cinematic motion previews remain conceptual animations; authentic recorded walkthrough videos and verified project screenshots are still outstanding and will be added only when genuine media assets are available.
+The homepage now uses a clearer numbered section hierarchy and more precise EduBridge AI wording based on its repository's research-prototype documentation. Cinematic motion previews remain conceptual animations; authentic recorded walkthrough videos and verified project screenshots are still outstanding and will be added only when genuine media assets are available.
 ## Selected projects
 - **EduBridge AI** — AI-powered education platform: https://educationbridge-ai.streamlit.app/
 - **Thor-Dataflow** — data workflow and analytics application: https://muhammadrafique.pythonanywhere.com/
