@@ -30,6 +30,19 @@ a{color:#d7ef65}
 </style>
 """,unsafe_allow_html=True)
 
+with st.sidebar:
+ st.markdown("### MR. / MUHAMMAD RAFIQUE")
+ st.caption("AI · DATA · SOFTWARE")
+ st.page_link("main.py",label="⌂  Main portfolio")
+ st.page_link("pages/1_Project_Lab.py",label="✳  Project Lab")
+ st.page_link("pages/2_GitHub_Showcase.py",label="⌘  GitHub Showcase")
+ st.page_link("pages/3_AI_Data_Science_Gallery.py",label="✦  AI & Data Science Gallery")
+ st.page_link("pages/4_Project_Stories.py",label="▣  Project Stories")
+ st.divider()
+ st.markdown("[GitHub ↗](https://github.com/MuhammadRafiq215) · [LinkedIn ↗](https://www.linkedin.com/in/muhammad-rafique-ai)")
+ st.markdown("[Email ↗](mailto:muhammadrafiqcoder@gmail.com)")
+
+
 st.markdown('<div class="hero"><div class="kicker">MUHAMMAD RAFIQUE / RESEARCH & BUILD LOG</div><h1>AI ideas.<br>Data in motion.</h1><p style="max-width:700px">A curated gallery of applied learning projects across machine learning, data workflows and AI-oriented software. Explore the problem space, tools and available live builds.</p><div class="kicker">EXPLORE · QUESTION · EXPERIMENT · IMPROVE</div></div>',unsafe_allow_html=True)
 st.write("")
 projects = [
