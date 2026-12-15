@@ -86,6 +86,8 @@ with st.sidebar:
     st.page_link(ROOT / "main.py", label="⌂  Main")
     st.page_link(ROOT / "pages" / "1_Project_Lab.py", label="✳  Project Lab")
     st.page_link(ROOT / "pages" / "2_GitHub_Showcase.py", label="⌘  GitHub Showcase", disabled=True)
+    st.page_link(ROOT / "pages" / "3_AI_Data_Science_Gallery.py", label="✦  AI & Data Science Gallery")
+    st.page_link(ROOT / "pages" / "4_Project_Stories.py", label="▣  Project Stories")
     st.markdown('<hr><div class="sidebar-section-label">CONNECT</div><div class="sidebar-socials"><a href="https://github.com/MuhammadRafiq215" target="_blank">GITHUB ↗</a><a href="https://www.linkedin.com/in/muhammad-rafique-ai" target="_blank">LINKEDIN ↗</a><a href="mailto:muhammadrafiqcoder@gmail.com">EMAIL ↗</a></div>', unsafe_allow_html=True)
  
 PROFILE = "https://github.com/MuhammadRafiq215"
