@@ -57,6 +57,13 @@ p{color:#454b5a;line-height:1.75}
 .hero h1{font-size:clamp(3.5rem,7vw,6.9rem);line-height:.9;letter-spacing:-.085em;margin:22px 0}
 .hero h1 .hot{background:linear-gradient(100deg,#e94227,#e54f65 55%,#7050d9);-webkit-background-clip:text;background-clip:text;color:transparent}
 .hero-copy{font-size:15px;max-width:650px;line-height:1.9;color:#3e4554}
+.case-study{padding:26px;border-radius:22px;background:linear-gradient(135deg,#171d35,#2c3157 68%,#46335e);border:1px solid #626b91;color:#fff;box-shadow:0 18px 42px #1c23451c}
+.case-study h3{color:#fff!important;font-size:clamp(1.5rem,3vw,2.2rem);margin:8px 0}
+.case-study p{color:#d8deee!important;font-size:12px}
+.case-label{font:700 9px 'DM Mono';letter-spacing:.16em;color:#d7ef65}
+.case-chip{display:inline-block;padding:7px 10px;margin:5px 5px 0 0;border:1px solid #7a83a7;border-radius:99px;background:#ffffff0d;color:#f4f4fa;font:9px 'DM Mono'}
+.case-note{padding:14px 16px;border-radius:13px;background:#ffffff0c;border:1px solid #ffffff20;color:#e1e5f1;font-size:11px;line-height:1.7}
+
 .chips{display:flex;gap:7px;flex-wrap:wrap;margin:18px 0 22px}.chip{font:700 9px 'DM Mono';padding:8px 10px;border-radius:99px;background:#fff8eb;border:1px solid #d9cabb;color:#33394a}
 .action{display:inline-block;padding:12px 16px;margin:4px 7px 4px 0;border-radius:10px;text-decoration:none!important;font-size:11px;font-weight:800;background:#fff8eb;color:#252a3b!important;border:1px solid #d7c8b9;transition:.22s}
 .action.primary{background:linear-gradient(100deg,#f04e2e,#e86b42);color:white!important;border-color:#e94d30;box-shadow:0 6px 0 #b93725}
@@ -114,7 +121,7 @@ div[data-testid="stTabs"] button[aria-selected="true"]{color:#e64c2d}
 st.markdown(f"<style>{CSS}</style>", unsafe_allow_html=True)
 
 with st.sidebar:
-    st.markdown('<div class="sidebar-top"><div class="sidebar-logo">MR<span>.</span></div><div class="sidebar-edition">PORTFOLIO / 2026</div></div>', unsafe_allow_html=True)
+    st.markdown('<div class="sidebar-top"><div class="sidebar-logo">MR<span>.</span></div><div class="sidebar-edition">PORTFOLIO / DEC 2026</div></div>', unsafe_allow_html=True)
     st.markdown('<div class="profile-card"><div class="profile-monogram">MR</div><div class="profile-name">Muhammad Rafique</div><div class="profile-role">A-Level Student · AI & Data Science<br>Python · Software Builder</div><div class="status">BUILDING & LEARNING</div></div>', unsafe_allow_html=True)
     st.markdown('<div class="side-label">PORTFOLIO PAGES</div>', unsafe_allow_html=True)
     st.page_link(ROOT / "main.py", label="⌂  Main portfolio")
@@ -134,7 +141,7 @@ def project_card(item, index):
     label = "OPEN LIVE PROJECT ↗" if url else "EXPLORE REPOSITORIES ↗"
     st.markdown(f'<div class="card project" style="--accent:{accent}"><div class="project-mark">{mark}</div><div class="project-kind">{kind}</div><h3>{title}</h3><p>{desc}</p><div class="tags">{tags}</div><a href="{href}" target="_blank" rel="noopener">{label}</a></div>', unsafe_allow_html=True)
 
-st.markdown('<div id="top"></div><div class="topbar"><div class="brand">MR<b>.</b> &nbsp; MUHAMMAD RAFIQUE</div><div class="nav"><a href="#about">ABOUT</a><a href="#work">WORK</a><a href="#skills">SKILLS</a><a href="#journey">JOURNEY</a><a href="#contact">CONTACT</a></div></div>', unsafe_allow_html=True)
+st.markdown('<div id="top"></div><div class="topbar"><div class="brand">MR<b>.</b> &nbsp; MUHAMMAD RAFIQUE</div><div class="nav"><a href="#about">ABOUT</a><a href="#work">WORK</a><a href="#case-studies">CASE STUDIES</a><a href="#skills">SKILLS</a><a href="#journey">JOURNEY</a><a href="#contact">CONTACT</a></div></div>', unsafe_allow_html=True)
 
 left, right = st.columns([1.13,.87], gap="large", vertical_alignment="center")
 with left:
@@ -196,6 +203,62 @@ for i in range(0,len(filtered),2):
         with col:
             project_card(item,projects.index(item))
 
+
+st.markdown('<div id="case-studies"></div>',unsafe_allow_html=True)
+section("03 / PROJECT CASE STUDIES","Go beyond the project card.","Choose a flagship build to explore its purpose, product focus and technical direction. Descriptions stay grounded in the work rather than invented performance claims.")
+case_studies = {
+    "EduBridge AI": {
+        "label":"AI × EDUCATION",
+        "headline":"Make learning feel more connected.",
+        "summary":"An education-focused application designed around subject-specific learning spaces and AI-assisted study experiences.",
+        "focus":"Organising learning support into clear subject workspaces and practical student-facing tools.",
+        "stack":["Python","Streamlit","Supabase","AI application concepts"],
+        "live":LIVE["EduBridge AI"],
+        "repo":"https://github.com/MuhammadRafiq215/EduBridge-AI",
+        "accent":"#ff7657"
+    },
+    "Thor-Dataflow": {
+        "label":"DATA × WORKFLOWS",
+        "headline":"Give datasets a useful next step.",
+        "summary":"A data workflow application focused on bringing dataset upload, analysis and reporting into one practical experience.",
+        "focus":"A user-oriented flow from bringing in a CSV dataset to exploring its contents and useful analytical outputs.",
+        "stack":["Python","CSV workflows","Data analysis","Reporting"],
+        "live":LIVE["Thor-Dataflow"],
+        "repo":"https://github.com/MuhammadRafiq215/Thor-Dataflow",
+        "accent":"#7b91ff"
+    },
+    "Northstar Student Management": {
+        "label":"EDTECH × APPLICATION ENGINEERING",
+        "headline":"Bring school information into one workflow.",
+        "summary":"A student management application intended to support student information and everyday academic administration.",
+        "focus":"Structuring school-related records and administrative tasks through a dedicated application interface.",
+        "stack":["Python","Flask","SQLAlchemy","Application workflows"],
+        "live":LIVE["Student Management System"],
+        "repo":"https://github.com/MuhammadRafiq215/Student-Manaagement-System",
+        "accent":"#39bca7"
+    }
+}
+case_name = st.selectbox("EXPLORE A FLAGSHIP PROJECT",list(case_studies.keys()),key="case_study_explorer")
+case = case_studies[case_name]
+case_tags = "".join(f'<span class="case-chip">{tag}</span>' for tag in case["stack"])
+case_html = f"""
+<div class="case-study" style="border-top:4px solid {case["accent"]}">
+  <div class="case-label">{case["label"]} &nbsp; / &nbsp; FEATURED CASE STUDY</div>
+  <h3>{case_name}</h3>
+  <div style="font:700 clamp(1.1rem,2.5vw,1.6rem) 'Space Grotesk';color:#fff;margin:8px 0 12px">{case["headline"]}</div>
+  <p>{case["summary"]}</p>
+  <div class="case-note"><b style="color:#d7ef65">PRODUCT FOCUS</b><br>{case["focus"]}</div>
+  <div style="margin-top:16px;font:700 9px 'DM Mono';letter-spacing:.14em;color:#c3cbe0">TECHNOLOGY & CONCEPTS</div>
+  <div>{case_tags}</div>
+</div>
+"""
+st.markdown(case_html,unsafe_allow_html=True)
+case_left,case_right=st.columns(2,gap="medium")
+with case_left:
+    st.link_button("OPEN LIVE APPLICATION ↗",case["live"],use_container_width=True)
+with case_right:
+    st.link_button("VIEW SOURCE REPOSITORY ↗",case["repo"],use_container_width=True)
+
 section("03 / INTERACTIVE SHOWCASE","Explore the work, not just the screenshots.","Open a live application inside this page where embedding is supported, or launch it in a separate tab for the full experience.")
 tab1,tab2 = st.tabs(["✳  LIVE PRODUCT PREVIEW","▣  PROJECT WALKTHROUGH"])
 with tab1:
@@ -203,7 +266,7 @@ with tab1:
     st.markdown(f'<div class="card blue"><h3>{selected}</h3><p>This is a live application preview. You can interact with the embedded app if the hosting site permits framing. For the complete experience, open the application in a new tab.</p><a href="{LIVE[selected]}" target="_blank">OPEN FULL APPLICATION ↗</a></div>',unsafe_allow_html=True)
     components.iframe(LIVE[selected],height=640,scrolling=True)
 with tab2:
-    st.markdown('<div class="card dark"><div class="kicker" style="color:#d7ef65">RAF I Q U E E / MOTION STUDIES · 12 DEC 2026</div><h3>Projects, in motion.</h3><p>An original animated preview layer for selected builds. These are conceptual motion graphics, not fabricated screen recordings. Explore the live applications in the preview tab.</p></div>',unsafe_allow_html=True)
+    st.markdown('<div class="card dark"><div class="kicker" style="color:#d7ef65">RAF I Q U E E / MOTION STUDIES · 15 DEC 2026</div><h3>Projects, in motion.</h3><p>An original animated preview layer for selected builds. These are conceptual motion graphics, not fabricated screen recordings. Explore the live applications in the preview tab.</p></div>',unsafe_allow_html=True)
     reel_projects = {
         "EduBridge AI": ("AI × EDUCATION", "A smarter space to learn.", "An AI-powered education platform built around subject-focused learning assistance and educational tools.", "#ff6748", "#8b72ff", LIVE["EduBridge AI"], "learning"),
         "Thor-Dataflow": ("DATA × WORKFLOWS", "From raw data to insight.", "A data workflow application for uploading datasets, performing analysis and presenting useful outputs.", "#5278ff", "#27c9b2", LIVE["Thor-Dataflow"], "data"),
@@ -286,4 +349,4 @@ for col,title,desc,style in [
 st.markdown('<div id="contact"></div>',unsafe_allow_html=True)
 section("08 / CONTACT","Good ideas deserve to be built.","For collaboration, project discussions, learning opportunities or professional networking.")
 st.markdown(f'<div class="contact"><div class="eyebrow" style="color:#d7ef65">MUHAMMAD RAFIQUE · RAFIQUEE</div><h2>Let’s make something useful.</h2><p>Explore my work, follow my learning journey or reach out through my professional profiles.</p><a class="action primary" href="{LINKEDIN}" target="_blank">CONNECT ON LINKEDIN ↗</a><a class="action" href="{GITHUB}" target="_blank">EXPLORE GITHUB ↗</a><a class="action" href="{EMAIL}">SEND AN EMAIL ↗</a></div>',unsafe_allow_html=True)
-st.markdown('<div class="footer">© 2026 MUHAMMAD RAFIQUE · DESIGNED WITH CURIOSITY. BUILT WITH INTENTION.</div>',unsafe_allow_html=True)
+st.markdown('<div class="footer">© 2026 MUHAMMAD RAFIQUE · LAST PORTFOLIO UPDATE: 15 DEC 2026 · DESIGNED WITH CURIOSITY.</div>',unsafe_allow_html=True)
