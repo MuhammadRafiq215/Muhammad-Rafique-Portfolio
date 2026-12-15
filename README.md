@@ -13,13 +13,14 @@ A cinematic, interactive Streamlit portfolio for **Muhammad Rafique (Rafiquee)**
 - Interactive project library with category filters and keyword search.
 - Live embedded previews for EduBridge AI, Thor-Dataflow and Student Management System, with direct launch links.
 - Animated cinematic project spotlights for EduBridge AI, Thor-Dataflow and Student Management System, with selectable previews and direct launch links.
+- Interactive flagship case-study explorer with project purpose, product focus, technology tags, live application links and source repository links.
 - Original CSS motion graphics, project-specific colour systems, animated interface concepts and reduced-motion support.
 - Dedicated Project Lab and GitHub Showcase pages.
 - Responsive layouts, keyboard focus styling and reduced-motion support.
 
 
-## Latest portfolio update — 12 December 2026
-The Project Walkthrough tab now includes selectable animated concept spotlights for the three deployed applications. These are original motion-graphics previews, not screen recordings. Authentic MP4 walkthrough reels are a separate next step and will be added only after the video files are actually rendered and verified.
+## Latest portfolio update — 15 December 2026
+The homepage now includes an interactive case-study explorer for EduBridge AI, Thor-Dataflow and Northstar, plus selectable animated concept spotlights in the Project Walkthrough tab. These motion graphics are conceptual previews, not screen recordings. Authentic MP4 walkthrough reels remain a separate future deliverable and will be added only after the video files are rendered and verified.
 
 ## Selected projects
 - **EduBridge AI** — AI-powered education platform: https://educationbridge-ai.streamlit.app/
@@ -51,7 +52,7 @@ streamlit run main.py
 - Git and GitHub
 
 ## Design notes
-The portfolio uses an editorial visual direction with a warm orange-red hero, oversized Space Grotesk typography, layered gradients, motion details, animated marquee, interactive project cards and a high-contrast navigation sidebar.
+The portfolio uses an editorial visual direction with a warm orange-red hero, oversized Space Grotesk typography, layered gradients, motion details, animated marquee, searchable project cards, interactive case studies and a high-contrast navigation sidebar.
 
 **Video note:** the repository does not yet contain verified personal demo-video URLs. The showcase therefore uses live interactive application previews rather than unrelated stock videos. Real project walkthrough recordings can be added when available.
 
