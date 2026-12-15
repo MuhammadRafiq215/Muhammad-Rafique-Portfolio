@@ -16,12 +16,15 @@ A cinematic, interactive Streamlit portfolio for **Muhammad Rafique (Rafiquee)**
 - Interactive flagship case-study explorer with project purpose, product focus, technology tags, live application links and source repository links.
 - Original CSS motion graphics, project-specific colour systems, animated interface concepts and reduced-motion support.
 - Dedicated Project Lab and GitHub Showcase pages.
+- Dedicated AI & Data Science Gallery with discipline filters, keyword search, project notes and available live links.
+- Project Stories experience with selectable case studies, problem framing, implementation direction, workflow maps and live application embeds where available.
 - Responsive layouts, keyboard focus styling and reduced-motion support.
 
 
 ## Latest portfolio update — 15 December 2026
-The homepage now includes an interactive case-study explorer for EduBridge AI, Thor-Dataflow and Northstar, plus selectable animated concept spotlights in the Project Walkthrough tab. These motion graphics are conceptual previews, not screen recordings. Authentic MP4 walkthrough reels remain a separate future deliverable and will be added only after the video files are rendered and verified.
+The portfolio now includes two additional Streamlit pages: an AI & Data Science Gallery and a Project Stories experience. The gallery supports category filtering, keyword search, project notes and available live links. Project Stories presents selected project context, implementation direction, workflow summaries and live embeds where available.
 
+The existing homepage also links to both new experiences through its sidebar navigation. Cinematic motion previews remain conceptual animations; authentic recorded walkthrough videos and verified project screenshots are still outstanding and will be added only when genuine media assets are available.
 ## Selected projects
 - **EduBridge AI** — AI-powered education platform: https://educationbridge-ai.streamlit.app/
 - **Thor-Dataflow** — data workflow and analytics application: https://muhammadrafique.pythonanywhere.com/
