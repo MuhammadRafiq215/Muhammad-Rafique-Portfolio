@@ -1,5 +1,6 @@
 import streamlit as st
 import streamlit.components.v1 as components
+import base64
 
 st.set_page_config(page_title="AI & Data Science Gallery | Muhammad Rafique", page_icon="✳", layout="wide")
 st.markdown("""
@@ -17,6 +18,7 @@ p{color:#c4cbe0;line-height:1.75}
 .hero:after{content:"";position:absolute;width:240px;height:240px;right:-65px;top:-80px;border:1px solid #ff765766;border-radius:50%;box-shadow:0 0 0 28px #ffffff08,0 0 0 60px #ffffff05;animation:orbit 24s linear infinite}
 .hero h1{font-size:clamp(2.3rem,6vw,4.8rem);line-height:.98;max-width:820px;margin:15px 0}
 .panel{padding:22px;border:1px solid #ffffff20;border-radius:19px;background:#ffffff0b;min-height:190px}
+.cover{display:block;width:100%;height:150px;object-fit:cover;border-radius:13px;margin-bottom:17px;border:1px solid #ffffff2a}
 .panel h3{font-size:1.2rem;margin:8px 0}
 .panel p{font-size:12px}
 .tag{display:inline-block;border:1px solid #ffffff2b;border-radius:99px;padding:6px 9px;margin:4px 4px 0 0;font:10px 'DM Mono';color:#e8eaf2}
@@ -67,7 +69,9 @@ for start in range(0,len(filtered),2):
  for col,p in zip(cols,filtered[start:start+2]):
   with col:
    tags="".join(f'<span class="tag">{t}</span>' for t in p["stack"])
-   st.markdown(f'<div class="panel"><div class="accent" style="background:{p["color"]}"></div><div class="kicker">{p["category"]} / {p["status"]}</div><h3>{p["name"]}</h3><p>{p["desc"]}</p>{tags}</div>',unsafe_allow_html=True)
+   svg=f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 330"><defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop stop-color="{p["color"]}"/><stop offset="1" stop-color="#171d35"/></linearGradient></defs><rect width="900" height="330" rx="24" fill="url(#g)"/><g stroke="#fff" stroke-opacity=".16"><path d="M0 82H900M0 165H900M0 248H900M150 0V330M300 0V330M450 0V330M600 0V330M750 0V330"/></g><circle cx="735" cy="95" r="125" fill="none" stroke="#fff" stroke-opacity=".3" stroke-width="3"/><circle cx="735" cy="95" r="85" fill="none" stroke="#fff" stroke-opacity=".2" stroke-width="2"/><rect x="60" y="55" width="220" height="220" rx="20" fill="#fff" fill-opacity=".12" stroke="#fff" stroke-opacity=".35"/><text x="88" y="185" fill="#fff" font-family="Arial" font-size="48" font-weight="700">MR.</text><text x="330" y="155" fill="#fff" font-family="Arial" font-size="29" font-weight="700">{p["category"].upper()}</text><text x="330" y="202" fill="#fff" fill-opacity=".82" font-family="Arial" font-size="19">PROJECT CONCEPT ARTWORK</text></svg>"""
+   art=base64.b64encode(svg.encode("utf-8")).decode("ascii")
+   st.markdown(f'<div class="panel"><img class="cover" src="data:image/svg+xml;base64,{art}" alt="{p["name"]} conceptual artwork"><div class="accent" style="background:{p["color"]}"></div><div class="kicker">{p["category"]} / {p["status"]}</div><h3>{p["name"]}</h3><p>{p["desc"]}</p>{tags}</div>',unsafe_allow_html=True)
    with st.expander("Explore project notes"):
     st.markdown("**Project focus**")
     st.write(p["focus"])
