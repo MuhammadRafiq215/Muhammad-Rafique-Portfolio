@@ -89,7 +89,7 @@ p{color:#454b5a;line-height:1.75}
 .project{min-height:315px;display:flex;flex-direction:column;gap:10px;position:relative;overflow:hidden}
 .project:after{content:'';position:absolute;width:125px;height:125px;right:-60px;top:-60px;border-radius:50%;background:var(--accent);opacity:.16;transition:transform .3s}
 .project:hover:after{transform:scale(1.7)}
-.project-mark{height:90px;border-radius:14px;background:var(--accent);display:flex;align-items:center;justify-content:center;color:white;font:700 25px 'Space Grotesk';letter-spacing:-.07em;box-shadow:inset 0 0 0 1px #ffffff44}
+.project-cover{display:block;width:100%;height:150px;object-fit:cover;border-radius:14px;border:1px solid #ffffff55;box-shadow:0 10px 24px #17192320}
 .project-kind{font:700 9px 'DM Mono';letter-spacing:.12em;text-transform:uppercase;color:var(--accent)}
 .project h3{font-size:17px;margin:0}.project p{font-size:11px;line-height:1.7}
 .tags{display:flex;gap:6px;flex-wrap:wrap}.tag{font:700 8px 'DM Mono';padding:5px 7px;border:1px solid #d7ccbe;border-radius:99px;background:#fff9ed;color:#343b4c}
@@ -141,7 +141,9 @@ def project_card(item, index):
     tags = "".join(f'<span class="tag">{t}</span>' for t in tech)
     href = url or f"{GITHUB}?tab=repositories"
     label = "OPEN LIVE PROJECT ↗" if url else "EXPLORE REPOSITORIES ↗"
-    st.markdown(f'<div class="card project" style="--accent:{accent}"><div class="project-mark">{mark}</div><div class="project-kind">{kind}</div><h3>{title}</h3><p>{desc}</p><div class="tags">{tags}</div><a href="{href}" target="_blank" rel="noopener">{label}</a></div>', unsafe_allow_html=True)
+    svg = f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 360"><defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop stop-color="{accent}"/><stop offset="1" stop-color="#171d35"/></linearGradient></defs><rect width="900" height="360" rx="28" fill="url(#g)"/><g opacity=".18" stroke="#fff"><path d="M0 90H900M0 180H900M0 270H900M150 0V360M300 0V360M450 0V360M600 0V360M750 0V360"/></g><circle cx="720" cy="90" r="135" fill="none" stroke="#fff" stroke-opacity=".28" stroke-width="2"/><circle cx="720" cy="90" r="95" fill="none" stroke="#fff" stroke-opacity=".2" stroke-width="2"/><rect x="72" y="70" width="250" height="220" rx="22" fill="#fff" fill-opacity=".12" stroke="#fff" stroke-opacity=".35"/><text x="104" y="205" fill="#fff" font-family="Arial" font-size="72" font-weight="700">{mark}</text><text x="365" y="175" fill="#fff" font-family="Arial" font-size="25" font-weight="700" letter-spacing="5">PROJECT / {index+1:02d}</text><path d="M365 205H760" stroke="#fff" stroke-opacity=".6" stroke-width="3"/><text x="365" y="245" fill="#fff" fill-opacity=".8" font-family="Arial" font-size="18">CONCEPT VISUAL · PORTFOLIO</text></svg>"""
+    art = base64.b64encode(svg.encode("utf-8")).decode("ascii")
+    st.markdown(f'<div class="card project" style="--accent:{accent}"><img class="project-cover" src="data:image/svg+xml;base64,{art}" alt="{title} conceptual project artwork"><div class="project-kind">{kind}</div><h3>{title}</h3><p>{desc}</p><div class="tags">{tags}</div><a href="{href}" target="_blank" rel="noopener">{label}</a></div>', unsafe_allow_html=True)
 
 st.markdown('<div id="top"></div><div class="topbar"><div class="brand">MR<b>.</b> &nbsp; MUHAMMAD RAFIQUE</div><div class="nav"><a href="#about">ABOUT</a><a href="#work">WORK</a><a href="#case-studies">CASE STUDIES</a><a href="#skills">SKILLS</a><a href="#journey">JOURNEY</a><a href="#contact">CONTACT</a></div></div>', unsafe_allow_html=True)
 
@@ -266,10 +268,16 @@ tab1,tab2 = st.tabs(["✳  LIVE PRODUCT PREVIEW","▣  PROJECT WALKTHROUGH"])
 with tab1:
     selected = st.selectbox("CHOOSE A LIVE BUILD",list(LIVE.keys()),key="preview_project")
     st.markdown(f'<div class="card blue"><h3>{selected}</h3><p>This is a live application preview. You can interact with the embedded app if the hosting site permits framing. For the complete experience, open the application in a new tab.</p><a href="{LIVE[selected]}" target="_blank">OPEN FULL APPLICATION ↗</a></div>',unsafe_allow_html=True)
-    components.iframe(LIVE[selected],height=640,scrolling=True)
+    st.markdown('<div class="card"><h3>Preview note</h3><p>Some hosting providers block their applications from being displayed inside another website. Use the direct launch link below for a reliable preview.</p></div>',unsafe_allow_html=True)
+    st.link_button("OPEN FULL APPLICATION ↗", LIVE[selected], use_container_width=True)
 with tab2:
     st.markdown('<div class="card dark"><div class="kicker" style="color:#d7ef65">RAF I Q U E E / MOTION STUDIES · 15 DEC 2026</div><h3>Projects, in motion.</h3><p>An original animated preview layer for selected builds. These are conceptual motion graphics, not fabricated screen recordings. Explore the live applications in the preview tab.</p></div>',unsafe_allow_html=True)
     reel_projects = {
+        "FastAPI CSV Data Pipeline": ("DATA × API", "A structured route for tabular data.", "An API-based CSV processing project tested with a dataset containing 38,964 rows and 22 columns.", "#31bca8", "#5278ff", GITHUB+"?tab=repositories", "data"),
+        "Used-Car Analysis & Model Training": ("MACHINE LEARNING", "Explore features. Train. Review.", "A project exploring used-car data, feature preparation and model training.", "#e2a84d", "#7650d9", GITHUB+"?tab=repositories", "data"),
+        "Employee Attrition Predictor": ("MACHINE LEARNING", "Find patterns in structured data.", "A predictive modelling project exploring employee data and factors associated with attrition.", "#db719b", "#7650d9", GITHUB+"?tab=repositories", "data"),
+        "Iris Flower Classification": ("CLASSIFICATION", "A foundational supervised-learning study.", "A classification project using flower measurements.", "#b28aff", "#5278ff", GITHUB+"?tab=repositories", "data"),
+        "Car Classification & Gold Dataset Analysis": ("DATA SCIENCE", "Turn structured data into findings.", "Learning projects exploring structured datasets, classification and practical analysis.", "#d88b55", "#31bca8", GITHUB+"?tab=repositories", "data"),
         "EduBridge AI": ("AI × EDUCATION", "A smarter space to learn.", "An AI-powered education platform built around subject-focused learning assistance and educational tools.", "#ff6748", "#8b72ff", LIVE["EduBridge AI"], "learning"),
         "Thor-Dataflow": ("DATA × WORKFLOWS", "From raw data to insight.", "A data workflow application for uploading datasets, performing analysis and presenting useful outputs.", "#5278ff", "#27c9b2", LIVE["Thor-Dataflow"], "data"),
         "Student Management System": ("SCHOOL × MANAGEMENT", "Bringing school workflows together.", "A student management application designed to organise student information and support academic administration workflows.", "#22a994", "#6682ff", LIVE["Student Management System"], "school"),
@@ -302,7 +310,7 @@ with tab2:
     components.html(reel_html, height=425, scrolling=False)
     st.markdown(f'<div class="card"><h3>{tagline}</h3><p>{copy}</p></div>', unsafe_allow_html=True)
     st.link_button("OPEN LIVE PROJECT ↗", project_url)
-    st.caption("Visual integrity: this is an original animated concept preview, not a screen recording of the deployed application.")
+    st.caption("Visual integrity: this is an original animated concept preview for the selected project, not a screen recording of the deployed application.")
     st.link_button("Browse project repositories",GITHUB+"?tab=repositories")
 
 st.markdown('<div id="skills"></div>',unsafe_allow_html=True)
