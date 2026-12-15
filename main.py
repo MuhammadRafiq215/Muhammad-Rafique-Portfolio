@@ -234,7 +234,7 @@ case_studies = {
         "focus":"Structuring school-related records and administrative tasks through a dedicated application interface.",
         "stack":["Python","Flask","SQLAlchemy","Application workflows"],
         "live":LIVE["Student Management System"],
-        "repo":"https://github.com/MuhammadRafiq215/Student-Manaagement-System",
+        "repo":"https://github.com/MuhammadRafiq215?tab=repositories",
         "accent":"#39bca7"
     }
 }
@@ -257,7 +257,7 @@ case_left,case_right=st.columns(2,gap="medium")
 with case_left:
     st.link_button("OPEN LIVE APPLICATION ↗",case["live"],use_container_width=True)
 with case_right:
-    st.link_button("VIEW SOURCE REPOSITORY ↗",case["repo"],use_container_width=True)
+    st.link_button("VIEW SOURCE / GITHUB REPOSITORIES ↗",case["repo"],use_container_width=True)
 
 section("03 / INTERACTIVE SHOWCASE","Explore the work, not just the screenshots.","Open a live application inside this page where embedding is supported, or launch it in a separate tab for the full experience.")
 tab1,tab2 = st.tabs(["✳  LIVE PRODUCT PREVIEW","▣  PROJECT WALKTHROUGH"])
