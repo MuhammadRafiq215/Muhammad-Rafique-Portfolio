@@ -1,5 +1,5 @@
 import streamlit as st
-import streamlit.components.v1 as components
+import base64
 
 st.set_page_config(page_title="Project Stories | Muhammad Rafique", page_icon="✳", layout="wide")
 st.markdown("""
@@ -12,6 +12,7 @@ p{color:#555c6d;line-height:1.75}
 [data-testid="stSidebar"]{background:#171d35}
 [data-testid="stSidebar"] a{color:#f7f4ec!important}
 .kicker{font:500 10px 'DM Mono';letter-spacing:.16em;color:#ed5636}
+.story-cover{display:block;width:100%;max-height:260px;object-fit:cover;border-radius:18px;margin:20px 0;border:1px solid #ffffff30}
 .story{padding:28px;border-radius:24px;background:linear-gradient(130deg,#171d35,#292e52 72%,#413153);color:#fff;border:1px solid #ffffff20;box-shadow:0 18px 55px #22233b20}
 .story h2{color:#fff!important;font-size:clamp(2rem,5vw,3.8rem);margin:10px 0}
 .story p{color:#d6dced}
@@ -50,7 +51,9 @@ stories={
 selected=st.selectbox("CHOOSE A PROJECT STORY",list(stories.keys()))
 p=stories[selected]
 tags="".join(f'<span class="tag">{x}</span>' for x in p["stack"])
-st.markdown(f'<div class="story" style="border-top:5px solid {p["color"]}"><div class="kicker" style="color:#d7ef65">{p["category"]} / PROJECT STORY</div><h2>{selected}</h2><p style="font-size:18px;color:#fff">{p["title"]}</p><p>{p["summary"]}</p><div>{tags}</div></div>',unsafe_allow_html=True)
+svg=f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 430"><defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop stop-color="{p["color"]}"/><stop offset="1" stop-color="#171d35"/></linearGradient></defs><rect width="1200" height="430" rx="30" fill="url(#g)"/><g stroke="#fff" stroke-opacity=".14"><path d="M0 107H1200M0 214H1200M0 321H1200M200 0V430M400 0V430M600 0V430M800 0V430M1000 0V430"/></g><circle cx="930" cy="135" r="185" fill="none" stroke="#fff" stroke-opacity=".28" stroke-width="3"/><circle cx="930" cy="135" r="125" fill="none" stroke="#fff" stroke-opacity=".2" stroke-width="2"/><rect x="72" y="74" width="300" height="280" rx="25" fill="#fff" fill-opacity=".12" stroke="#fff" stroke-opacity=".35"/><text x="115" y="240" fill="#fff" font-family="Arial" font-size="82" font-weight="700">MR.</text><text x="430" y="190" fill="#fff" font-family="Arial" font-size="36" font-weight="700">{p["category"]}</text><text x="430" y="245" fill="#fff" fill-opacity=".82" font-family="Arial" font-size="22">PROJECT STORY / CONCEPT VISUAL</text></svg>"""
+art=base64.b64encode(svg.encode("utf-8")).decode("ascii")
+st.markdown(f'<div class="story" style="border-top:5px solid {p["color"]}"><div class="kicker" style="color:#d7ef65">{p["category"]} / PROJECT STORY</div><h2>{selected}</h2><img class="story-cover" src="data:image/svg+xml;base64,{art}" alt="{selected} conceptual project artwork"><p style="font-size:18px;color:#fff">{p["title"]}</p><p>{p["summary"]}</p><div>{tags}</div></div>',unsafe_allow_html=True)
 left,right=st.columns(2,gap="large")
 with left:
  st.subheader("The problem space")
@@ -69,6 +72,5 @@ with a:
  else: st.info("No public live deployment is listed for this project.")
 with b: st.link_button("OPEN SOURCE / PROJECT COLLECTION ↗",p["repo"],use_container_width=True)
 if p["live"]:
- with st.expander("Try the live application inside this page"):
-  components.iframe(p["live"],height=620,scrolling=True)
-st.caption("The workflow maps are explanatory summaries, not verified internal architecture diagrams. Add screenshots or recorded demos when genuine captures are available.")
+ st.info("The hosting provider may block embedded previews. Use the direct launch button above for the most reliable experience.")
+st.caption("Artwork on this page is original conceptual portfolio artwork, not a screenshot of the deployed product. Workflow maps are explanatory summaries, not verified internal architecture diagrams.")
